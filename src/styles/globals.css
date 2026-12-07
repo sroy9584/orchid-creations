@@ -242,6 +242,48 @@
   z-index: 0;
 }
 
+/* Infinite Client Logo Marquee Animations */
+@keyframes clients-marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes clients-marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.clients-marquee-mask {
+  mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
+}
+
+.clients-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.clients-marquee-left {
+  animation: clients-marquee-left 78s linear infinite;
+}
+
+.clients-marquee-right {
+  animation: clients-marquee-right 78s linear infinite;
+}
+
+.clients-marquee-right-slow {
+  animation: clients-marquee-right 82s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .glass-card,
   .glass-btn-primary,
