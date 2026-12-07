@@ -124,7 +124,7 @@ export const SeamlessVideoBanner: React.FC = () => {
 
   return (
     <div
-      className="relative w-full overflow-hidden bg-[#0D1516] border-y border-white/10 shadow-2xl select-none"
+      className="relative w-full overflow-hidden bg-[#07070C] border-y border-white/10 shadow-2xl select-none"
       aria-label="Orchid Creation Video Editing Timeline Ribbon"
     >
       <div className="relative w-full h-14 sm:h-20 md:h-24 lg:h-28 xl:aspect-[1794/128] min-h-[52px] sm:min-h-[72px] md:min-h-[88px] lg:min-h-[105px]">
@@ -150,20 +150,20 @@ export const SeamlessVideoBanner: React.FC = () => {
         />
 
         {/* Matching Dark Tint Overlay (Harmonized with hero video background) */}
-        <div className="absolute inset-0 bg-[#0D1516]/30 pointer-events-none z-10" />
+        <div className="absolute inset-0 bg-[#07070C]/30 pointer-events-none z-10" />
 
         {/* Soft Radial Vignette matching the upper background mood */}
         <div
           className="absolute inset-0 z-10 pointer-events-none"
           style={{
             background:
-              'radial-gradient(ellipse at center, rgba(13, 21, 22, 0.18) 0%, rgba(13, 21, 22, 0.50) 65%, rgba(13, 21, 22, 0.90) 100%)',
+              'radial-gradient(ellipse at center, rgba(7, 7, 12, 0.18) 0%, rgba(7, 7, 12, 0.50) 65%, rgba(7, 7, 12, 0.90) 100%)',
           }}
         />
 
         {/* Soft Left & Right Vignette Blends so timeline edges dissolve into dark background */}
-        <div className="absolute top-0 bottom-0 left-0 w-8 sm:w-24 bg-gradient-to-r from-[#0D1516] via-[#0D1516]/85 to-transparent pointer-events-none z-10" />
-        <div className="absolute top-0 bottom-0 right-0 w-8 sm:w-24 bg-gradient-to-l from-[#0D1516] via-[#0D1516]/85 to-transparent pointer-events-none z-10" />
+        <div className="absolute top-0 bottom-0 left-0 w-8 sm:w-24 bg-gradient-to-r from-[#07070C] via-[#07070C]/85 to-transparent pointer-events-none z-10" />
+        <div className="absolute top-0 bottom-0 right-0 w-8 sm:w-24 bg-gradient-to-l from-[#07070C] via-[#07070C]/85 to-transparent pointer-events-none z-10" />
       </div>
     </div>
   );

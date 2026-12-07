@@ -37,7 +37,7 @@ export const Navbar: React.FC = () => {
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
           ? 'py-3 glass-nav'
-          : 'py-5 bg-[#0D1516]/45 backdrop-blur-md border-b border-white/5'
+          : 'py-5 bg-[#07070C]/45 backdrop-blur-md border-b border-white/5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -45,7 +45,7 @@ export const Navbar: React.FC = () => {
           {/* Brand Logo */}
           <Link
             to="/"
-            className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-[#BF54A3] rounded-lg p-1"
+            className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-[#D946EF] rounded-lg p-1"
           >
             <div className="flex items-center gap-3">
               <img
@@ -54,10 +54,10 @@ export const Navbar: React.FC = () => {
                 className="h-10 w-10 object-contain transition-transform duration-300 group-hover:scale-105"
               />
               <div className="flex flex-col">
-                <span className="text-base sm:text-lg font-extrabold tracking-wider text-white group-hover:text-[#D977BF] transition-colors leading-tight">
-                  ORCHID <span className="font-light text-[#D977BF]">CREATION</span>
+                <span className="text-base sm:text-lg font-extrabold tracking-wider text-white group-hover:text-[#E879F9] transition-colors leading-tight">
+                  ORCHID <span className="font-light text-[#E879F9]">CREATION</span>
                 </span>
-                <span className="text-[9px] uppercase tracking-wider text-[#189981] font-mono font-semibold">
+                <span className="text-[9px] uppercase tracking-wider text-[#2DD4BF] font-mono font-semibold">
                   GIVING WINGS TO YOUR STORIES
                 </span>
               </div>
@@ -84,7 +84,7 @@ export const Navbar: React.FC = () => {
                     {isActive && (
                       <motion.div
                         layoutId="activeNavIndicator"
-                        className="absolute inset-0 rounded-full bg-gradient-to-r from-[#BF54A3]/25 to-[#107361]/20 border border-[#D977BF]/45 shadow-[0_0_16px_rgba(191,84,163,0.25),inset_0_1px_0_rgba(255,255,255,0.16)]"
+                        className="absolute inset-0 rounded-full bg-gradient-to-r from-[#D946EF]/25 to-[#14B8A6]/20 border border-[#E879F9]/45 shadow-[0_0_16px_rgba(217,70,239,0.25),inset_0_1px_0_rgba(255,255,255,0.16)]"
                         transition={{ type: 'spring', bounce: 0.25, duration: 0.5 }}
                       />
                     )}
@@ -109,14 +109,14 @@ export const Navbar: React.FC = () => {
           <div className="flex md:hidden items-center gap-2">
             <Link
               to="/contact"
-              className="text-xs font-semibold px-3 py-1.5 rounded-full bg-[#BF54A3] text-white border border-[#BF54A3]/40"
+              className="text-xs font-semibold px-3 py-1.5 rounded-full bg-gradient-to-r from-[#D946EF] to-[#9333EA] text-white border border-[#E879F9]/45 shadow-sm"
             >
               Contact
             </Link>
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-[#BF54A3]"
+              className="p-2 rounded-xl bg-white/5 border border-white/10 text-white hover:bg-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-[#D946EF]"
               aria-label="Toggle navigation menu"
               aria-expanded={mobileMenuOpen}
             >
@@ -134,7 +134,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden border-b border-white/10 bg-[#0D1516]/95 backdrop-blur-2xl overflow-hidden px-4 pt-3 pb-6 shadow-2xl"
+            className="md:hidden border-b border-white/10 bg-[#07070C]/95 backdrop-blur-2xl overflow-hidden px-4 pt-3 pb-6 shadow-2xl"
           >
             <div className="flex flex-col space-y-2">
               {navLinks.map((link) => (
@@ -144,7 +144,7 @@ export const Navbar: React.FC = () => {
                   className={({ isActive }) =>
                     `px-4 py-3 rounded-xl text-base font-medium flex items-center justify-between transition-colors ${
                       isActive
-                        ? 'bg-[#BF54A3]/20 text-white border border-[#BF54A3]/40 font-semibold'
+                        ? 'bg-[#D946EF]/20 text-white border border-[#D946EF]/40 font-semibold'
                         : 'text-neutral-300 hover:bg-white/5 hover:text-white'
                     }`
                   }

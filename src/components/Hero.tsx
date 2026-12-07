@@ -39,11 +39,11 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
         transition={{ duration: 0.5, delay: 0.08 }}
         className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 border border-white/20 backdrop-blur-xl shadow-xl mb-3 sm:mb-4 md:mb-5 pointer-events-auto"
       >
-        <Sparkles className="w-3 h-3 text-[#BF54A3]" />
-        <span className="text-[10px] sm:text-xs font-semibold tracking-wider uppercase text-[#F0F2F2]">
+        <Sparkles className="w-3 h-3 text-[#D946EF]" />
+        <span className="text-[10px] sm:text-xs font-semibold tracking-wider uppercase text-[#F5F7FA]">
           CREATIVE VIDEO POST-PRODUCTION STUDIO
         </span>
-        <span className="text-[9px] sm:text-[10px] px-1.5 py-0.2 rounded-full bg-[#BF54A3]/20 text-[#D977BF] font-mono border border-[#BF54A3]/30">
+        <span className="text-[9px] sm:text-[10px] px-1.5 py-0.2 rounded-full bg-[#D946EF]/20 text-[#E879F9] font-mono border border-[#D946EF]/30">
           EST. {siteConfig.establishedYear}
         </span>
       </motion.div>
@@ -56,7 +56,7 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
         className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white max-w-4xl leading-[1.15] drop-shadow-[0_4px_16px_rgba(0,0,0,0.95)] drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] mb-2 sm:mb-3"
       >
         GIVING WINGS TO YOUR{' '}
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361] drop-shadow-[0_0_25px_rgba(191,84,163,0.6)]">
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF] drop-shadow-[0_0_25px_rgba(217,70,239,0.55)]">
           STORIES.
         </span>
       </motion.h1>
@@ -104,7 +104,7 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
       >
         {/* Stat 1: 5+ Years */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-1 sm:px-3 py-0.5 sm:py-0">
-          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#BF54A3]/20 border border-[#BF54A3]/35 flex items-center justify-center text-[#D977BF] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
+          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#D946EF]/20 border border-[#D946EF]/35 flex items-center justify-center text-[#E879F9] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
             <Award className="w-3 h-3 sm:w-4 sm:h-4" />
           </div>
           <div className="text-center sm:text-left min-w-0">
@@ -119,7 +119,7 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
 
         {/* Stat 2: 620+ Films */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-1 sm:px-3 py-0.5 sm:py-0">
-          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#107361]/25 border border-[#189981]/40 flex items-center justify-center text-[#22B89C] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
+          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#14B8A6]/25 border border-[#2DD4BF]/40 flex items-center justify-center text-[#2DD4BF] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
             <Film className="w-3 h-3 sm:w-4 sm:h-4" />
           </div>
           <div className="text-center sm:text-left min-w-0">
@@ -134,7 +134,7 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
 
         {/* Stat 3: 4K Ultra HD */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-1 sm:px-3 py-0.5 sm:py-0">
-            <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#592D4D]/35 border border-[#BF54A3]/40 flex items-center justify-center text-[#D977BF] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
+            <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#7C3AED]/35 border border-[#D946EF]/40 flex items-center justify-center text-[#E879F9] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
               <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
             </div>
             <div className="text-center sm:text-left min-w-0">

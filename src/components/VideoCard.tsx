@@ -179,7 +179,7 @@ export const VideoCard: React.FC<VideoCardProps> = ({
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.95 }}
       transition={{ duration: 0.35, ease: 'easeOut' }}
-      className="group relative rounded-2xl overflow-hidden glass-card flex flex-col cursor-pointer focus-within:ring-2 focus-within:ring-[#BF54A3] select-none"
+      className="group relative rounded-2xl overflow-hidden glass-card flex flex-col cursor-pointer focus-within:ring-2 focus-within:ring-[#D946EF] select-none"
       onClick={handleClick}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
@@ -204,7 +204,7 @@ export const VideoCard: React.FC<VideoCardProps> = ({
         />
 
         {/* Ambient Overlay Vignette */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0D1516] via-black/25 to-transparent opacity-80 group-hover:opacity-50 transition-opacity duration-300 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#07070C] via-black/25 to-transparent opacity-80 group-hover:opacity-50 transition-opacity duration-300 pointer-events-none" />
 
         {/* Top Badges */}
         <div
@@ -222,13 +222,13 @@ export const VideoCard: React.FC<VideoCardProps> = ({
             {categoryTitle || video.categoryId}
           </span>
           {isPreviewing ? (
-            <span className="shrink-0 flex items-center gap-1 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-[#BF54A3] backdrop-blur-md text-white border border-[#D977BF]/40 shadow-glow-accent animate-pulse">
+            <span className="shrink-0 flex items-center gap-1 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-gradient-to-r from-[#D946EF] to-[#9333EA] backdrop-blur-md text-white border border-[#E879F9]/45 shadow-glow-accent animate-pulse">
               <span className="w-1.5 h-1.5 rounded-full bg-white" />
               PREVIEW
             </span>
           ) : isBestProjectVideo(video) ? (
             <span
-              className={`shrink-0 whitespace-nowrap flex items-center gap-1 font-semibold rounded-full bg-[#BF54A3] backdrop-blur-md text-white border border-[#D977BF]/40 shadow-glow-accent ${
+              className={`shrink-0 whitespace-nowrap flex items-center gap-1 font-semibold rounded-full bg-gradient-to-r from-[#D946EF] to-[#9333EA] backdrop-blur-md text-white border border-[#E879F9]/45 shadow-glow-accent ${
                 compact
                   ? 'text-[9.5px] px-2 py-0.5'
                   : 'text-[10px] sm:text-[11px] px-2 sm:px-2.5 py-0.5 sm:py-1'
@@ -244,13 +244,13 @@ export const VideoCard: React.FC<VideoCardProps> = ({
         {video.duration && !isPreviewing && (
           <div className="absolute bottom-2.5 right-2.5 z-20 pointer-events-none flex items-center gap-1.5">
             {video.viewCount !== undefined && (
-              <span className="flex items-center gap-1 text-[10px] font-mono font-medium px-2 py-0.5 rounded bg-black/80 backdrop-blur-md text-[#D977BF] border border-white/10 shadow-sm">
-                <Eye className="w-2.5 h-2.5 text-[#BF54A3]" />
+              <span className="flex items-center gap-1 text-[10px] font-mono font-medium px-2 py-0.5 rounded bg-black/80 backdrop-blur-md text-[#E879F9] border border-white/10 shadow-sm">
+                <Eye className="w-2.5 h-2.5 text-[#D946EF]" />
                 <span>{formatViewCount(video.viewCount)}</span>
               </span>
             )}
             <span className="flex items-center gap-1 text-[10px] font-mono font-semibold px-2 py-0.5 rounded bg-black/80 backdrop-blur-md text-white/95 border border-white/10 shadow-sm">
-              <Clock className="w-2.5 h-2.5 text-[#22B89C]" />
+              <Clock className="w-2.5 h-2.5 text-[#2DD4BF]" />
               <span>{video.duration}</span>
             </span>
           </div>
@@ -264,7 +264,7 @@ export const VideoCard: React.FC<VideoCardProps> = ({
                 key={idx}
                 className={`h-1 flex-1 rounded-full transition-all duration-300 ${
                   idx === currentFrameIndex
-                    ? 'bg-[#BF54A3] shadow-[0_0_8px_rgba(191,84,163,0.9)]'
+                    ? 'bg-[#D946EF] shadow-[0_0_8px_rgba(217,70,239,0.9)]'
                     : idx < currentFrameIndex
                     ? 'bg-white/70'
                     : 'bg-white/20'
@@ -281,8 +281,8 @@ export const VideoCard: React.FC<VideoCardProps> = ({
             whileTap={{ scale: 0.95 }}
             className={`w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center text-white shadow-[0_8px_25px_rgba(0,0,0,0.55)] transition-all duration-300 ${
               isPreviewing
-                ? 'bg-[#BF54A3] border border-[#D977BF] shadow-[0_0_28px_rgba(191,84,163,0.75)] scale-105'
-                : 'bg-white/15 backdrop-blur-md border border-white/30 group-hover:bg-[#BF54A3] group-hover:border-[#D977BF] group-hover:shadow-[0_0_24px_rgba(191,84,163,0.6)] group-hover:scale-105'
+                ? 'bg-[#D946EF] border border-[#E879F9] shadow-[0_0_28px_rgba(217,70,239,0.75)] scale-105'
+                : 'bg-white/15 backdrop-blur-md border border-white/30 group-hover:bg-[#D946EF] group-hover:border-[#E879F9] group-hover:shadow-[0_0_24px_rgba(217,70,239,0.6)] group-hover:scale-105'
             }`}
           >
             <Play className="w-5 h-5 sm:w-6 sm:h-6 fill-current ml-0.5 text-white" />
@@ -298,7 +298,7 @@ export const VideoCard: React.FC<VideoCardProps> = ({
       >
         <div>
           <h3
-            className={`font-semibold text-[#F0F2F2] group-hover:text-[#D977BF] transition-colors line-clamp-1 ${
+            className={`font-semibold text-[#F5F7FA] group-hover:text-[#E879F9] transition-colors line-clamp-1 ${
               compact ? 'text-sm sm:text-[15px]' : 'text-base sm:text-lg'
             }`}
           >
@@ -319,19 +319,19 @@ export const VideoCard: React.FC<VideoCardProps> = ({
             compact ? 'mt-3 pt-2.5' : 'mt-4 pt-3'
           }`}
         >
-          <span className="flex items-center gap-1.5 text-[#D977BF] group-hover:text-white font-medium transition-colors">
+          <span className="flex items-center gap-1.5 text-[#E879F9] group-hover:text-white font-medium transition-colors">
             Watch Film
             <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">→</span>
           </span>
           <div className="flex items-center gap-1.5">
             {video.viewCount !== undefined && (
               <span className="text-[11px] font-mono text-neutral-300 font-medium flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/5 border border-white/10 shadow-sm">
-                <Eye className="w-3 h-3 text-[#D977BF]" />
+                <Eye className="w-3 h-3 text-[#E879F9]" />
                 <span>{formatViewCount(video.viewCount)}</span>
               </span>
             )}
-            <span className="text-[11px] font-mono text-[#22B89C] font-semibold flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#107361]/15 border border-[#189981]/30">
-              <Clock className="w-3 h-3 text-[#22B89C]" />
+            <span className="text-[11px] font-mono text-[#2DD4BF] font-semibold flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#14B8A6]/15 border border-[#2DD4BF]/30">
+              <Clock className="w-3 h-3 text-[#2DD4BF]" />
               <span>{video.duration || '4K Film'}</span>
             </span>
           </div>

@@ -20,10 +20,10 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
           className="lg:col-span-5 relative"
         >
           {/* Ambient backlight */}
-          <div className="ambient-glow bg-[#BF54A3]/20 w-80 h-80 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+          <div className="ambient-glow bg-[#D946EF]/20 w-80 h-80 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
 
           <div className="relative rounded-3xl overflow-hidden glass-card p-3 border border-white/15 shadow-2xl">
-            <div className="relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#0D1516] border border-white/10">
+            <div className="relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#07070C] border border-white/10">
               <img
                 src={siteConfig.founderPhotoPath}
                 alt={`${siteConfig.founderName} - ${siteConfig.founderRole}`}
@@ -34,13 +34,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
               />
 
               {/* Gradient overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0D1516] via-[#0D1516]/20 to-transparent opacity-80" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#07070C] via-[#07070C]/20 to-transparent opacity-80" />
 
               {/* Founder Overlay Info */}
-              <div className="absolute bottom-3.5 left-3.5 right-3.5 p-3.5 rounded-xl bg-[#0D1516]/75 backdrop-blur-xl border border-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
+              <div className="absolute bottom-3.5 left-3.5 right-3.5 p-3.5 rounded-xl bg-[#07070C]/75 backdrop-blur-xl border border-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
                 <div className="text-base font-bold text-white flex items-center justify-between">
                   <span>{siteConfig.founderName}</span>
-                  <span className="text-[10px] font-mono uppercase px-2.5 py-0.5 rounded-full bg-[#BF54A3]/20 text-[#D977BF] border border-[#D977BF]/35">
+                  <span className="text-[10px] font-mono uppercase px-2.5 py-0.5 rounded-full bg-[#D946EF]/20 text-[#E879F9] border border-[#E879F9]/35">
                     Lead Editor
                   </span>
                 </div>
@@ -57,10 +57,10 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.3, duration: 0.5 }}
-            className="absolute -bottom-4 right-1 sm:-right-4 sm:-bottom-6 p-3 sm:p-4 rounded-2xl glass-card border-[#BF54A3]/35 shadow-glow-accent bg-[#0D1516]/90 backdrop-blur-xl"
+            className="absolute -bottom-4 right-1 sm:-right-4 sm:-bottom-6 p-3 sm:p-4 rounded-2xl glass-card border-[#D946EF]/35 shadow-glow-accent bg-[#07070C]/90 backdrop-blur-xl"
           >
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#BF54A3]/25 to-[#592D4D]/30 border border-[#BF54A3]/35 text-[#D977BF] flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#D946EF]/25 to-[#7C3AED]/30 border border-[#D946EF]/35 text-[#E879F9] flex items-center justify-center">
                 <Award className="w-5 h-5" />
               </div>
               <div>
@@ -90,7 +90,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
 
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-tight">
               CRAFTING CINEMATIC STORIES WITH{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#BF54A3] to-[#107361]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E879F9] to-[#2DD4BF]">
                 PRECISION &amp; PASSION.
               </span>
             </h2>
@@ -112,27 +112,27 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
             {/* Quick Studio Bio Metrics (Base Location is wide across 2 columns) */}
             <div className="grid grid-cols-1 sm:grid-cols-4 gap-3 pt-3 border-t border-white/10">
               {/* Established (1 col) */}
-              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#BF54A3]/35 transition-colors sm:col-span-1 flex flex-col justify-center">
+              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#D946EF]/35 transition-colors sm:col-span-1 flex flex-col justify-center">
                 <div className="flex items-center gap-1.5 text-neutral-400 text-xs mb-1">
-                  <Calendar className="w-3.5 h-3.5 text-[#D977BF]" />
+                  <Calendar className="w-3.5 h-3.5 text-[#E879F9]" />
                   <span>Established</span>
                 </div>
                 <div className="text-base font-bold text-white">{siteConfig.establishedYear}</div>
               </div>
 
               {/* Founder (1 col) */}
-              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#BF54A3]/35 transition-colors sm:col-span-1 flex flex-col justify-center">
+              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#D946EF]/35 transition-colors sm:col-span-1 flex flex-col justify-center">
                 <div className="flex items-center gap-1.5 text-neutral-400 text-xs mb-1">
-                  <User className="w-3.5 h-3.5 text-[#D977BF]" />
+                  <User className="w-3.5 h-3.5 text-[#E879F9]" />
                   <span>Founder</span>
                 </div>
                 <div className="text-base font-bold text-white">{siteConfig.founderName}</div>
               </div>
 
               {/* Base Location (2 cols - Wide) */}
-              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#189981]/40 transition-colors sm:col-span-2 flex flex-col justify-center">
+              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#2DD4BF]/40 transition-colors sm:col-span-2 flex flex-col justify-center">
                 <div className="flex items-center gap-1.5 text-neutral-400 text-xs mb-1">
-                  <MapPin className="w-3.5 h-3.5 text-[#22B89C]" />
+                  <MapPin className="w-3.5 h-3.5 text-[#2DD4BF]" />
                   <span>Base Location</span>
                 </div>
                 <div className="text-xs sm:text-[13px] font-semibold text-white leading-snug line-clamp-2">
@@ -143,14 +143,14 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
 
             {/* Software & Skills Pills */}
             <div>
-              <div className="text-xs font-mono uppercase tracking-wider text-[#D977BF] font-semibold mb-2">
+              <div className="text-xs font-mono uppercase tracking-wider text-[#E879F9] font-semibold mb-2">
                 Industry Standard Software &amp; Suites:
               </div>
               <div className="flex flex-wrap gap-2">
                 {siteConfig.skills.software.map((sw) => (
                   <span
                     key={sw}
-                    className="px-3 py-1.5 rounded-full text-xs font-medium bg-white/[0.04] border border-white/10 text-neutral-300 hover:border-[#BF54A3]/40 hover:text-white transition-colors"
+                    className="px-3 py-1.5 rounded-full text-xs font-medium bg-white/[0.04] border border-white/10 text-neutral-300 hover:border-[#D946EF]/40 hover:text-white transition-colors"
                   >
                     {sw}
                   </span>
@@ -185,7 +185,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
                 key={disc}
                 className="glass-card rounded-2xl p-5 border border-white/10 flex items-start gap-3"
               >
-                <div className="w-8 h-8 rounded-lg bg-[#107361]/20 border border-[#189981]/30 text-[#22B89C] flex items-center justify-center shrink-0 mt-0.5">
+                <div className="w-8 h-8 rounded-lg bg-[#14B8A6]/20 border border-[#2DD4BF]/30 text-[#2DD4BF] flex items-center justify-center shrink-0 mt-0.5">
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div>

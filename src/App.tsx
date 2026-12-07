@@ -29,11 +29,11 @@ export const App: React.FC = () => {
   return (
     <Router>
       <ScrollToTop />
-      <div className="relative flex flex-col min-h-screen bg-[#0D1516] text-[#F0F2F2] selection:bg-[#BF54A3]/30 selection:text-white">
+      <div className="relative flex flex-col min-h-screen bg-[#07070C] text-[#F5F7FA] selection:bg-[#D946EF]/35 selection:text-white">
         {/* Subtle atmospheric ambient backdrop across all pages */}
         <div
           aria-hidden="true"
-          className="fixed inset-0 pointer-events-none z-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-10%,rgba(191,84,163,0.12),transparent_70%),radial-gradient(ellipse_60%_45%_at_90%_85%,rgba(16,115,97,0.1),transparent_70%)]"
+          className="fixed inset-0 pointer-events-none z-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-10%,rgba(217,70,239,0.13),transparent_70%),radial-gradient(ellipse_60%_45%_at_90%_85%,rgba(20,184,166,0.11),transparent_70%),radial-gradient(ellipse_50%_40%_at_10%_50%,rgba(124,58,237,0.09),transparent_70%)]"
         />
 
         {/* Sticky Glass Navbar */}

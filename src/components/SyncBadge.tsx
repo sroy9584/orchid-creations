@@ -55,7 +55,7 @@ export const SyncBadge: React.FC<SyncBadgeProps> = ({ metadata }) => {
       <span className="text-white/20">•</span>
 
       <span>
-        <span className="text-[#BF54A3] font-semibold">{metadata.videosSynchronized}</span> Videos
+        <span className="text-[#D946EF] font-semibold">{metadata.videosSynchronized}</span> Videos
       </span>
     </div>
   );

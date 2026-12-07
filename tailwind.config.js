@@ -8,49 +8,49 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Base Charcoal Slate (Derived from #192526)
+        // Deep Midnight Cinema Obsidian
         background: {
-          DEFAULT: '#0D1516',
-          secondary: '#192526', // Exact Adobe Palette #192526
-          tertiary: '#243436',
-          card: 'rgba(25, 37, 38, 0.75)',
+          DEFAULT: '#07070C',
+          secondary: '#10111B',
+          tertiary: '#181A2A',
+          card: 'rgba(16, 17, 27, 0.78)',
         },
-        // Crisp Porcelain Text (Exact Adobe Palette #F0F2F2)
+        // Crisp Cool Porcelain Text
         primary: {
-          DEFAULT: '#F0F2F2', // Exact Adobe Palette #F0F2F2
-          muted: '#A5B5B6',
-          dark: '#687B7C',
+          DEFAULT: '#F5F7FA',
+          muted: '#9CA3B4',
+          dark: '#6B7280',
         },
-        // Signature Orchid Magenta (Exact Adobe Palette #BF54A3)
+        // Modern Vivid Orchid Magenta
         accent: {
-          DEFAULT: '#BF54A3', // Exact Adobe Palette #BF54A3
-          light: '#D977BF',
-          dark: '#8E3476',
-          plum: '#592D4D',   // Exact Adobe Palette #592D4D
-          glow: 'rgba(191, 84, 163, 0.28)',
+          DEFAULT: '#D946EF',
+          light: '#E879F9',
+          dark: '#A21CAF',
+          plum: '#6D28D9',
+          glow: 'rgba(217, 70, 239, 0.32)',
         },
-        // Deep Orchid Plum (Exact Adobe Palette #592D4D)
+        // Royal Cinema Violet
         plum: {
-          DEFAULT: '#592D4D',
-          dark: '#3D1E34',
-          light: '#7A3F6A',
-          glow: 'rgba(89, 45, 77, 0.35)',
+          DEFAULT: '#7C3AED',
+          dark: '#4C1D95',
+          light: '#A855F7',
+          glow: 'rgba(124, 58, 237, 0.35)',
         },
-        // Emerald Teal Accent (Exact Adobe Palette #107361)
+        // Aurora Mint-Teal Accent
         teal: {
-          DEFAULT: '#107361', // Exact Adobe Palette #107361
-          light: '#189981',
-          dark: '#0B4E42',
-          glow: 'rgba(16, 115, 97, 0.25)',
+          DEFAULT: '#14B8A6',
+          light: '#2DD4BF',
+          dark: '#0F766E',
+          glow: 'rgba(20, 184, 166, 0.28)',
         },
         glass: {
-          bg: 'rgba(240, 242, 242, 0.04)',
-          'bg-hover': 'rgba(240, 242, 242, 0.08)',
-          'bg-active': 'rgba(191, 84, 163, 0.15)',
-          border: 'rgba(240, 242, 242, 0.12)',
-          'border-hover': 'rgba(191, 84, 163, 0.35)',
-          'border-accent': 'rgba(191, 84, 163, 0.55)',
-          'border-teal': 'rgba(16, 115, 97, 0.45)',
+          bg: 'rgba(245, 247, 250, 0.04)',
+          'bg-hover': 'rgba(245, 247, 250, 0.08)',
+          'bg-active': 'rgba(217, 70, 239, 0.16)',
+          border: 'rgba(245, 247, 250, 0.11)',
+          'border-hover': 'rgba(217, 70, 239, 0.42)',
+          'border-accent': 'rgba(232, 121, 249, 0.55)',
+          'border-teal': 'rgba(45, 212, 191, 0.45)',
         },
       },
       fontFamily: {
@@ -63,12 +63,12 @@ export default {
         'glass-heavy': '24px',
       },
       boxShadow: {
-        'glass-sm': '0 4px 16px 0 rgba(13, 21, 22, 0.5)',
-        'glass-md': '0 8px 32px 0 rgba(13, 21, 22, 0.6)',
-        'glass-lg': '0 12px 48px 0 rgba(13, 21, 22, 0.75)',
-        'glow-accent': '0 0 35px -5px rgba(191, 84, 163, 0.4)',
-        'glow-plum': '0 0 35px -5px rgba(89, 45, 77, 0.45)',
-        'glow-teal': '0 0 35px -5px rgba(16, 115, 97, 0.35)',
+        'glass-sm': '0 4px 16px 0 rgba(4, 4, 9, 0.55)',
+        'glass-md': '0 8px 32px 0 rgba(4, 4, 9, 0.65)',
+        'glass-lg': '0 12px 48px 0 rgba(4, 4, 9, 0.8)',
+        'glow-accent': '0 0 36px -5px rgba(217, 70, 239, 0.42)',
+        'glow-plum': '0 0 36px -5px rgba(124, 58, 237, 0.45)',
+        'glow-teal': '0 0 36px -5px rgba(20, 184, 166, 0.35)',
       },
       animation: {
         'pulse-slow': 'pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite',

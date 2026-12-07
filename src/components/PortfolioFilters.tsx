@@ -39,7 +39,7 @@ export const PortfolioFilters: React.FC<PortfolioFiltersProps> = ({
           {selectedCategory === 'all' && (
             <motion.div
               layoutId="activeFilterIndicator"
-              className="absolute inset-0 rounded-full border border-[#BF54A3]/60 pointer-events-none"
+              className="absolute inset-0 rounded-full border border-[#D946EF]/60 pointer-events-none"
               transition={{ type: 'spring', bounce: 0.2, duration: 0.5 }}
             />
           )}
@@ -63,7 +63,7 @@ export const PortfolioFilters: React.FC<PortfolioFiltersProps> = ({
               {isSelected && (
                 <motion.div
                   layoutId="activeFilterIndicator"
-                  className="absolute inset-0 rounded-full border border-[#BF54A3]/60 pointer-events-none"
+                  className="absolute inset-0 rounded-full border border-[#D946EF]/60 pointer-events-none"
                   transition={{ type: 'spring', bounce: 0.2, duration: 0.5 }}
                 />
               )}

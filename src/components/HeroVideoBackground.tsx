@@ -296,28 +296,28 @@ export const HeroVideoBackground: React.FC<HeroVideoBackgroundProps> = ({ videos
           Optimized brightness & contrast for vibrant visuals and crisp legibility
           ========================================================= */}
       {/* 1. Subtle dark tint overlay */}
-      <div className="absolute inset-0 bg-[#0D1516]/30 z-[15] pointer-events-none" />
+      <div className="absolute inset-0 bg-[#07070C]/30 z-[15] pointer-events-none" />
 
       {/* 2. Soft center-to-edge radial vignette */}
       <div
         className="absolute inset-0 z-[15] pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse at center, rgba(13, 21, 22, 0.18) 0%, rgba(13, 21, 22, 0.50) 55%, rgba(13, 21, 22, 0.90) 100%)',
+            'radial-gradient(ellipse at center, rgba(7, 7, 12, 0.18) 0%, rgba(7, 7, 12, 0.50) 55%, rgba(7, 7, 12, 0.90) 100%)',
         }}
       />
 
       {/* 3. LEFT EDGE VIGNETTE (Fades video edge seamlessly into page background) */}
-      <div className="absolute top-0 bottom-0 left-0 w-36 sm:w-64 md:w-80 bg-gradient-to-r from-[#0D1516] via-[#0D1516]/90 via-40% to-transparent z-[15] pointer-events-none" />
+      <div className="absolute top-0 bottom-0 left-0 w-36 sm:w-64 md:w-80 bg-gradient-to-r from-[#07070C] via-[#07070C]/90 via-40% to-transparent z-[15] pointer-events-none" />
 
       {/* 4. RIGHT EDGE VIGNETTE (Fades video edge seamlessly into page background) */}
-      <div className="absolute top-0 bottom-0 right-0 w-36 sm:w-64 md:w-80 bg-gradient-to-l from-[#0D1516] via-[#0D1516]/90 via-40% to-transparent z-[15] pointer-events-none" />
+      <div className="absolute top-0 bottom-0 right-0 w-36 sm:w-64 md:w-80 bg-gradient-to-l from-[#07070C] via-[#07070C]/90 via-40% to-transparent z-[15] pointer-events-none" />
 
       {/* 5. DOWN (BOTTOM) EDGE VIGNETTE (Deep fade melting video into Featured section) */}
-      <div className="absolute bottom-0 inset-x-0 h-44 sm:h-64 bg-gradient-to-t from-[#0D1516] via-[#0D1516]/95 via-45% to-transparent z-[15] pointer-events-none" />
+      <div className="absolute bottom-0 inset-x-0 h-44 sm:h-64 bg-gradient-to-t from-[#07070C] via-[#07070C]/95 via-45% to-transparent z-[15] pointer-events-none" />
 
       {/* 6. TOP EDGE VIGNETTE (Subtle blend under navbar) */}
-      <div className="absolute top-0 inset-x-0 h-28 sm:h-36 bg-gradient-to-b from-[#0D1516] via-[#0D1516]/80 to-transparent z-[15] pointer-events-none" />
+      <div className="absolute top-0 inset-x-0 h-28 sm:h-36 bg-gradient-to-b from-[#07070C] via-[#07070C]/80 to-transparent z-[15] pointer-events-none" />
     </div>
   );
 };

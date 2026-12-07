@@ -28,8 +28,8 @@ export const Portfolio: React.FC = () => {
   return (
     <div className="relative pt-32 pb-24 min-h-screen overflow-hidden">
       {/* Ambient background glows (Orchid & Teal) */}
-      <div className="ambient-glow bg-[#BF54A3]/20 w-[600px] h-[600px] top-24 left-1/2 -translate-x-1/2" />
-      <div className="ambient-glow bg-[#107361]/20 w-[450px] h-[450px] top-1/3 -right-24" />
+      <div className="ambient-glow bg-[#D946EF]/20 w-[600px] h-[600px] top-24 left-1/2 -translate-x-1/2" />
+      <div className="ambient-glow bg-[#14B8A6]/20 w-[450px] h-[450px] top-1/3 -right-24" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
@@ -39,7 +39,7 @@ export const Portfolio: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             className="eyebrow-badge mb-4"
           >
-            <Film className="w-3.5 h-3.5 text-[#22B89C]" />
+            <Film className="w-3.5 h-3.5 text-[#2DD4BF]" />
             620+ FILMS • YOUTUBE PORTFOLIO VAULT
           </motion.div>
 
@@ -50,7 +50,7 @@ export const Portfolio: React.FC = () => {
             className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight"
           >
             OUR{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF]">
               WORK
             </span>
           </motion.h1>
@@ -80,7 +80,7 @@ export const Portfolio: React.FC = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search by video title or ID (e.g. FargqR3UwXo, Teaser)..."
-                className="w-full pl-11 pr-10 py-3 rounded-full bg-white/[0.06] border border-white/15 focus:border-[#D977BF] focus:ring-2 focus:ring-[#BF54A3]/30 text-white placeholder-neutral-400 text-xs sm:text-sm backdrop-blur-xl transition-all outline-none shadow-[0_8px_28px_rgba(13,21,22,0.5),inset_0_1px_0_rgba(255,255,255,0.08)] focus:shadow-[0_0_24px_rgba(191,84,163,0.28)]"
+                className="w-full pl-11 pr-10 py-3 rounded-full bg-white/[0.06] border border-white/15 focus:border-[#E879F9] focus:ring-2 focus:ring-[#D946EF]/30 text-white placeholder-neutral-400 text-xs sm:text-sm backdrop-blur-xl transition-all outline-none shadow-[0_8px_28px_rgba(13,21,22,0.5),inset_0_1px_0_rgba(255,255,255,0.08)] focus:shadow-[0_0_24px_rgba(217,70,239,0.28)]"
               />
               {searchQuery && (
                 <button
@@ -97,12 +97,12 @@ export const Portfolio: React.FC = () => {
             {searchQuery && (
               <div className="mt-2.5 flex items-center justify-between px-3 text-xs text-neutral-400">
                 <span>
-                  Found <strong className="text-white font-mono">{allFilteredCount}</strong> {allFilteredCount === 1 ? 'matching project' : 'matching projects'} for &ldquo;<span className="text-[#D977BF]">{searchQuery}</span>&rdquo;
+                  Found <strong className="text-white font-mono">{allFilteredCount}</strong> {allFilteredCount === 1 ? 'matching project' : 'matching projects'} for &ldquo;<span className="text-[#E879F9]">{searchQuery}</span>&rdquo;
                 </span>
                 <button
                   type="button"
                   onClick={clearSearch}
-                  className="text-[#BF54A3] hover:underline text-[11px] font-medium"
+                  className="text-[#D946EF] hover:underline text-[11px] font-medium"
                 >
                   Clear search
                 </button>
@@ -127,7 +127,7 @@ export const Portfolio: React.FC = () => {
             <span className="font-semibold text-white uppercase tracking-wider text-xs sm:text-sm">
               {getCategoryTitle(selectedCategory)}
             </span>
-            <span className="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-[11px] text-[#BF54A3] font-mono">
+            <span className="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-[11px] text-[#D946EF] font-mono">
               {allFilteredCount} {allFilteredCount === 1 ? 'project' : 'projects'}
             </span>
           </div>

@@ -55,8 +55,8 @@ export const About: React.FC = () => {
   return (
     <div className="relative pt-32 pb-20 min-h-screen overflow-hidden">
       {/* Ambient background glows */}
-      <div className="ambient-glow bg-[#BF54A3]/15 w-[600px] h-[600px] top-24 left-1/4 -translate-x-1/2" />
-      <div className="ambient-glow bg-[#107361]/15 w-[450px] h-[450px] top-1/2 -right-24" />
+      <div className="ambient-glow bg-[#D946EF]/15 w-[600px] h-[600px] top-24 left-1/4 -translate-x-1/2" />
+      <div className="ambient-glow bg-[#14B8A6]/15 w-[450px] h-[450px] top-1/2 -right-24" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
@@ -74,10 +74,10 @@ export const About: React.FC = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F0F2F2] tracking-tight"
+            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F5F7FA] tracking-tight"
           >
             ABOUT{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF]">
               ORCHID CREATION
             </span>
           </motion.h1>
@@ -114,7 +114,7 @@ export const About: React.FC = () => {
                   key={i}
                   className="glass-card rounded-2xl p-6 border border-white/10 flex flex-col justify-between"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#BF54A3]/15 to-[#592D4D]/20 text-[#D977BF] border border-[#BF54A3]/30 flex items-center justify-center mb-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#D946EF]/15 to-[#7C3AED]/20 text-[#E879F9] border border-[#D946EF]/30 flex items-center justify-center mb-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
                     <Icon className="w-5 h-5" />
                   </div>
                   <div>
@@ -147,7 +147,7 @@ export const About: React.FC = () => {
                 className="relative p-6 rounded-2xl glass-card border border-white/10 flex flex-col justify-between"
               >
                 <div className="flex items-center justify-between mb-2">
-                  <div className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#D977BF] to-[#22B89C] font-mono">
+                  <div className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#E879F9] to-[#2DD4BF] font-mono">
                     {m.year}
                   </div>
                   <span className="text-[11px] font-mono text-neutral-500 border border-white/10 bg-white/[0.03] px-2 py-0.5 rounded-full">

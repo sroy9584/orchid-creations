@@ -9,8 +9,8 @@ export const Services: React.FC = () => {
   return (
     <div className="relative pt-32 pb-20 min-h-screen overflow-hidden">
       {/* Ambient background glows */}
-      <div className="ambient-glow bg-[#BF54A3]/15 w-[550px] h-[550px] top-24 left-1/3 -translate-x-1/2" />
-      <div className="ambient-glow bg-[#107361]/15 w-[450px] h-[450px] top-1/2 -right-24" />
+      <div className="ambient-glow bg-[#D946EF]/15 w-[550px] h-[550px] top-24 left-1/3 -translate-x-1/2" />
+      <div className="ambient-glow bg-[#14B8A6]/15 w-[450px] h-[450px] top-1/2 -right-24" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
@@ -28,10 +28,10 @@ export const Services: React.FC = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F0F2F2] tracking-tight"
+            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F5F7FA] tracking-tight"
           >
             OUR{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF]">
               SERVICES
             </span>
           </motion.h1>

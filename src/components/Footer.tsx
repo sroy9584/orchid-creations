@@ -35,10 +35,10 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative z-10 mt-24 section-divider bg-[#0D1516]/95 overflow-hidden">
+    <footer className="relative z-10 mt-24 section-divider bg-[#07070C]/95 overflow-hidden">
       {/* Ambient background glows (Orchid & Emerald) */}
-      <div className="ambient-glow bg-[#BF54A3]/15 w-96 h-96 -bottom-48 -left-24" />
-      <div className="ambient-glow bg-[#107361]/15 w-96 h-96 -bottom-48 -right-24" />
+      <div className="ambient-glow bg-[#D946EF]/15 w-96 h-96 -bottom-48 -left-24" />
+      <div className="ambient-glow bg-[#14B8A6]/15 w-96 h-96 -bottom-48 -right-24" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-12">
@@ -57,7 +57,7 @@ export const Footer: React.FC = () => {
           </p>
 
           <div className="flex items-center gap-2 text-xs text-neutral-400">
-            <MapPin className="w-4 h-4 text-[#BF54A3] shrink-0" />
+            <MapPin className="w-4 h-4 text-[#D946EF] shrink-0" />
             <span>{siteConfig.location}</span>
           </div>
         </div>
@@ -72,7 +72,7 @@ export const Footer: React.FC = () => {
               <li key={link.name}>
                 <Link
                   to={link.path}
-                  className="hover:text-[#BF54A3] transition-colors inline-block"
+                  className="hover:text-[#D946EF] transition-colors inline-block"
                 >
                   {link.name}
                 </Link>
@@ -88,27 +88,27 @@ export const Footer: React.FC = () => {
           </h4>
           <ul className="space-y-2.5 text-sm text-neutral-400">
             <li>
-              <Link to="/portfolio" className="hover:text-[#BF54A3] transition-colors">
+              <Link to="/portfolio" className="hover:text-[#D946EF] transition-colors">
                 Bengali Wedding Films
               </Link>
             </li>
             <li>
-              <Link to="/portfolio" className="hover:text-[#BF54A3] transition-colors">
+              <Link to="/portfolio" className="hover:text-[#D946EF] transition-colors">
                 Cinematic Teasers &amp; Highlights
               </Link>
             </li>
             <li>
-              <Link to="/services" className="hover:text-[#BF54A3] transition-colors">
+              <Link to="/services" className="hover:text-[#D946EF] transition-colors">
                 DaVinci Color Grading
               </Link>
             </li>
             <li>
-              <Link to="/services" className="hover:text-[#BF54A3] transition-colors">
+              <Link to="/services" className="hover:text-[#D946EF] transition-colors">
                 2D/3D Motion Graphics
               </Link>
             </li>
             <li>
-              <Link to="/pricing" className="hover:text-[#BF54A3] transition-colors">
+              <Link to="/pricing" className="hover:text-[#D946EF] transition-colors">
                 Brand Reels &amp; Shorts
               </Link>
             </li>
@@ -132,7 +132,7 @@ export const Footer: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={social.title}
-                className="w-9 h-9 rounded-xl bg-white/[0.05] hover:bg-[#BF54A3]/25 border border-white/10 hover:border-[#D977BF]/50 text-neutral-300 hover:text-white flex items-center justify-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] hover:shadow-[0_0_18px_rgba(191,84,163,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:scale-105"
+                className="w-9 h-9 rounded-xl bg-white/[0.05] hover:bg-[#D946EF]/25 border border-white/10 hover:border-[#E879F9]/50 text-neutral-300 hover:text-white flex items-center justify-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] hover:shadow-[0_0_18px_rgba(217,70,239,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:scale-105"
               >
                 {getSocialIcon(social.platform)}
               </a>
@@ -142,7 +142,7 @@ export const Footer: React.FC = () => {
           <div className="pt-2">
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 text-xs font-semibold text-[#D977BF] hover:text-white transition-colors group"
+              className="inline-flex items-center gap-2 text-xs font-semibold text-[#E879F9] hover:text-white transition-colors group"
             >
               <span>Request Project Proposal</span>
               <span className="transition-transform group-hover:translate-x-1">→</span>
@@ -164,7 +164,7 @@ export const Footer: React.FC = () => {
           <button
             type="button"
             onClick={scrollToTop}
-            className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-neutral-300 hover:text-white border border-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-[#BF54A3]"
+            className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-neutral-300 hover:text-white border border-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-[#D946EF]"
             aria-label="Back to top"
           >
             <span>TOP</span>

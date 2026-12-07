@@ -14,8 +14,8 @@ export const Pricing: React.FC = () => {
   return (
     <div className="relative pt-32 pb-20 min-h-screen overflow-hidden">
       {/* Ambient background glows */}
-      <div className="ambient-glow bg-[#BF54A3]/15 w-[600px] h-[600px] top-24 left-1/2 -translate-x-1/2" />
-      <div className="ambient-glow bg-[#107361]/15 w-[450px] h-[450px] top-1/2 -left-24" />
+      <div className="ambient-glow bg-[#D946EF]/15 w-[600px] h-[600px] top-24 left-1/2 -translate-x-1/2" />
+      <div className="ambient-glow bg-[#14B8A6]/15 w-[450px] h-[450px] top-1/2 -left-24" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
@@ -33,10 +33,10 @@ export const Pricing: React.FC = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F0F2F2] tracking-tight"
+            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F5F7FA] tracking-tight"
           >
             EDITING{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF]">
               PACKAGES (₹)
             </span>
           </motion.h1>
@@ -59,7 +59,7 @@ export const Pricing: React.FC = () => {
         </div>
 
         {/* Custom Quote Card */}
-        <div className="mt-16 glass-card rounded-3xl p-8 sm:p-10 border border-[#BF54A3]/30 bg-gradient-to-r from-[#592D4D]/30 to-[#192526]/50 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="mt-16 glass-card rounded-3xl p-8 sm:p-10 border border-[#D946EF]/35 bg-gradient-to-r from-[#6D28D9]/25 via-[#10111B]/80 to-[#14B8A6]/15 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="max-w-2xl space-y-2 text-center md:text-left">
             <h3 className="text-xl sm:text-2xl font-bold text-white">
               Need a Custom Project Quotation?
@@ -83,9 +83,9 @@ export const Pricing: React.FC = () => {
         {/* Important Terms & Policy Notes */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-5 rounded-2xl bg-white/[0.04] border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex items-start gap-3.5">
-            <ShieldCheck className="w-5 h-5 text-[#D977BF] shrink-0 mt-0.5" />
+            <ShieldCheck className="w-5 h-5 text-[#E879F9] shrink-0 mt-0.5" />
             <div className="space-y-1">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-[#D977BF] font-semibold">
+              <h4 className="text-xs font-mono uppercase tracking-wider text-[#E879F9] font-semibold">
                 Payment Milestones
               </h4>
               <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed">
@@ -95,9 +95,9 @@ export const Pricing: React.FC = () => {
           </div>
 
           <div className="p-5 rounded-2xl bg-white/[0.04] border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex items-start gap-3.5">
-            <AlertCircle className="w-5 h-5 text-[#22B89C] shrink-0 mt-0.5" />
+            <AlertCircle className="w-5 h-5 text-[#2DD4BF] shrink-0 mt-0.5" />
             <div className="space-y-1">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-[#22B89C] font-semibold">
+              <h4 className="text-xs font-mono uppercase tracking-wider text-[#2DD4BF] font-semibold">
                 Scope &amp; Complexity Note
               </h4>
               <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed">

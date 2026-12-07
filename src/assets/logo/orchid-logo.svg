@@ -2,13 +2,13 @@
   <!-- Adobe Color Theme Gradient Definitions -->
   <defs>
     <linearGradient id="orchidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#BF54A3" />
-      <stop offset="60%" stop-color="#592D4D" />
-      <stop offset="100%" stop-color="#107361" />
+      <stop offset="0%" stop-color="#E879F9" />
+      <stop offset="60%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#14B8A6" />
     </linearGradient>
     <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="rgba(191, 84, 163, 0.5)" />
-      <stop offset="100%" stop-color="rgba(16, 115, 97, 0)" />
+      <stop offset="0%" stop-color="rgba(217, 70, 239, 0.55)" />
+      <stop offset="100%" stop-color="rgba(20, 184, 166, 0)" />
     </linearGradient>
   </defs>
 
@@ -19,23 +19,23 @@
     
     <!-- Central Lens Ring -->
     <circle cx="30" cy="30" r="24" stroke="url(#orchidGrad)" stroke-width="2.5" stroke-dasharray="8 4" opacity="0.8" />
-    <circle cx="30" cy="30" r="16" stroke="rgba(240,242,242,0.25)" stroke-width="1.5" />
+    <circle cx="30" cy="30" r="16" stroke="rgba(245,247,250,0.25)" stroke-width="1.5" />
     
-    <!-- Petals / Shutter Blades in Orchid & Plum -->
+    <!-- Petals / Shutter Blades in Orchid & Violet -->
     <path d="M30 10 C38 20 38 40 30 50 C22 40 22 20 30 10 Z" fill="url(#orchidGrad)" fill-opacity="0.9" />
-    <path d="M10 30 C20 22 40 22 50 30 C40 38 20 38 10 30 Z" fill="#107361" fill-opacity="0.85" />
-    <circle cx="30" cy="30" r="4.5" fill="#F0F2F2" />
+    <path d="M10 30 C20 22 40 22 50 30 C40 38 20 38 10 30 Z" fill="#14B8A6" fill-opacity="0.85" />
+    <circle cx="30" cy="30" r="4.5" fill="#F5F7FA" />
   </g>
 
   <!-- Typography: ORCHID CREATION -->
   <g transform="translate(85, 42)">
-    <text x="0" y="0" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="24" font-weight="800" letter-spacing="4" fill="#F0F2F2">
+    <text x="0" y="0" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="24" font-weight="800" letter-spacing="4" fill="#F5F7FA">
       ORCHID
     </text>
-    <text x="135" y="0" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="24" font-weight="400" letter-spacing="4" fill="#BF54A3">
+    <text x="135" y="0" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="24" font-weight="400" letter-spacing="4" fill="#E879F9">
       CREATION
     </text>
-    <text x="2" y="18" font-family="'Inter', sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.5" fill="#107361">
+    <text x="2" y="18" font-family="'Inter', sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.5" fill="#2DD4BF">
       POST-PRODUCTION STUDIO • EST. 2019
     </text>
   </g>

@@ -13,9 +13,9 @@ export const SocialLinks: React.FC = () => {
       case 'facebook':
         return <Facebook className="w-5 h-5 text-blue-400" />;
       case 'whatsapp':
-        return <MessageSquare className="w-5 h-5 text-[#22B89C]" />;
+        return <MessageSquare className="w-5 h-5 text-[#2DD4BF]" />;
       default:
-        return <Mail className="w-5 h-5 text-[#D977BF]" />;
+        return <Mail className="w-5 h-5 text-[#E879F9]" />;
     }
   };
 
@@ -31,7 +31,7 @@ export const SocialLinks: React.FC = () => {
             rel="noopener noreferrer"
             whileHover={{ scale: 1.015, y: -2 }}
             whileTap={{ scale: 0.98 }}
-            className={`glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between group border border-white/10 hover:border-[#BF54A3]/40 transition-all ${
+            className={`glass-card rounded-2xl p-4 sm:p-5 flex items-center justify-between group border border-white/10 hover:border-[#D946EF]/40 transition-all ${
               isEmail ? 'sm:col-span-2' : ''
             }`}
           >
@@ -40,7 +40,7 @@ export const SocialLinks: React.FC = () => {
                 {getIcon(item.platform)}
               </div>
               <div className="min-w-0">
-                <div className="text-sm font-bold text-white group-hover:text-[#BF54A3] transition-colors">
+                <div className="text-sm font-bold text-white group-hover:text-[#D946EF] transition-colors">
                   {item.title}
                 </div>
                 <div
@@ -53,7 +53,7 @@ export const SocialLinks: React.FC = () => {
               </div>
             </div>
 
-            <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-neutral-400 group-hover:text-white group-hover:bg-[#BF54A3]/30 transition-all shrink-0 ml-2">
+            <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-neutral-400 group-hover:text-white group-hover:bg-[#D946EF]/30 transition-all shrink-0 ml-2">
               <ArrowUpRight className="w-4 h-4" />
             </div>
           </motion.a>

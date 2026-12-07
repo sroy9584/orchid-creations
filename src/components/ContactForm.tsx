@@ -216,7 +216,7 @@ Date: ${timestamp} (IST)
                   href={lastSubmittedUrls.gmail}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#BF54A3] to-[#592D4D] text-white font-semibold text-xs sm:text-sm flex items-center gap-2 shadow-lg hover:brightness-110 transition-all cursor-pointer"
+                  className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#D946EF] to-[#7C3AED] text-white font-semibold text-xs sm:text-sm flex items-center gap-2 shadow-lg hover:brightness-110 transition-all cursor-pointer"
                 >
                   <Mail className="w-4 h-4" />
                   <span>Send via Web Gmail</span>
@@ -261,7 +261,7 @@ Date: ${timestamp} (IST)
               htmlFor="fullName"
               className="block text-xs font-semibold uppercase tracking-wider text-neutral-300 font-mono mb-2"
             >
-              Full Name <span className="text-[#BF54A3]">*</span>
+              Full Name <span className="text-[#D946EF]">*</span>
             </label>
             <input
               type="text"
@@ -281,7 +281,7 @@ Date: ${timestamp} (IST)
               htmlFor="email"
               className="block text-xs font-semibold uppercase tracking-wider text-neutral-300 font-mono mb-2"
             >
-              Email Address <span className="text-[#BF54A3]">*</span>
+              Email Address <span className="text-[#D946EF]">*</span>
             </label>
             <input
               type="email"
@@ -329,14 +329,14 @@ Date: ${timestamp} (IST)
               name="service"
               value={formData.service}
               onChange={handleChange}
-              className="glass-input text-sm bg-[#192526] text-[#F0F2F2]"
+              className="glass-input text-sm bg-[#10111B] text-[#F5F7FA]"
             >
               {servicesConfig.map((s) => (
-                <option key={s.id} value={s.title} className="bg-[#192526] text-[#F0F2F2]">
+                <option key={s.id} value={s.title} className="bg-[#10111B] text-[#F5F7FA]">
                   {s.title}
                 </option>
               ))}
-              <option value="Custom Post-Production" className="bg-[#192526] text-[#F0F2F2]">
+              <option value="Custom Post-Production" className="bg-[#10111B] text-[#F5F7FA]">
                 Other / Custom Post-Production
               </option>
             </select>
@@ -349,7 +349,7 @@ Date: ${timestamp} (IST)
             htmlFor="projectDescription"
             className="block text-xs font-semibold uppercase tracking-wider text-neutral-300 font-mono mb-2"
           >
-            Project Description &amp; Requirements <span className="text-[#BF54A3]">*</span>
+            Project Description &amp; Requirements <span className="text-[#D946EF]">*</span>
           </label>
           <textarea
             id="projectDescription"
@@ -388,7 +388,7 @@ Date: ${timestamp} (IST)
             onClick={handleWhatsAppSend}
             className="glass-btn-secondary w-full sm:w-auto text-sm font-semibold !py-3.5 !px-6 text-neutral-300 hover:text-white cursor-pointer"
           >
-            <MessageSquare className="w-4 h-4 text-[#22B89C]" />
+            <MessageSquare className="w-4 h-4 text-[#2DD4BF]" />
             <span>Send via WhatsApp</span>
           </button>
         </div>
@@ -396,7 +396,7 @@ Date: ${timestamp} (IST)
         {/* Informational micro-copy */}
         <p className="text-[11px] text-neutral-400 font-mono pt-1">
           ✓ Enquiries are formatted and delivered directly to{' '}
-          <span className="text-[#D977BF] font-semibold">{siteConfig.contactEmail}</span>.
+          <span className="text-[#E879F9] font-semibold">{siteConfig.contactEmail}</span>.
         </p>
       </form>
     </div>

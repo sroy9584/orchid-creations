@@ -15,8 +15,8 @@ export const Contact: React.FC = () => {
   return (
     <div className="relative pt-32 pb-24 min-h-screen overflow-hidden">
       {/* Ambient background glows */}
-      <div className="ambient-glow bg-[#BF54A3]/15 w-[600px] h-[600px] top-24 left-1/3 -translate-x-1/2" />
-      <div className="ambient-glow bg-[#107361]/15 w-[450px] h-[450px] top-1/2 -right-24" />
+      <div className="ambient-glow bg-[#D946EF]/15 w-[600px] h-[600px] top-24 left-1/3 -translate-x-1/2" />
+      <div className="ambient-glow bg-[#14B8A6]/15 w-[450px] h-[450px] top-1/2 -right-24" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
@@ -34,10 +34,10 @@ export const Contact: React.FC = () => {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F0F2F2] tracking-tight"
+            className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#F5F7FA] tracking-tight"
           >
             GET IN{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF]">
               TOUCH
             </span>
           </motion.h1>
@@ -64,7 +64,7 @@ export const Contact: React.FC = () => {
 
               <div className="space-y-4">
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#BF54A3]/15 border border-[#BF54A3]/30 text-[#D977BF] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#D946EF]/15 border border-[#D946EF]/30 text-[#E879F9] flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
@@ -79,7 +79,7 @@ export const Contact: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#107361]/20 border border-[#189981]/30 text-[#22B89C] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#14B8A6]/20 border border-[#2DD4BF]/30 text-[#2DD4BF] flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -88,7 +88,7 @@ export const Contact: React.FC = () => {
                     </div>
                     <a
                       href={`mailto:${siteConfig.contactEmail}`}
-                      className="text-sm font-semibold text-white hover:text-[#D977BF] transition-colors mt-0.5 block"
+                      className="text-sm font-semibold text-white hover:text-[#E879F9] transition-colors mt-0.5 block"
                     >
                       {siteConfig.contactEmail}
                     </a>
@@ -96,7 +96,7 @@ export const Contact: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#107361]/20 border border-[#189981]/35 text-[#22B89C] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#14B8A6]/20 border border-[#2DD4BF]/35 text-[#2DD4BF] flex items-center justify-center shrink-0">
                     <MessageSquare className="w-5 h-5" />
                   </div>
                   <div>
@@ -107,7 +107,7 @@ export const Contact: React.FC = () => {
                       href={directWhatsApp}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm font-semibold text-[#22B89C] hover:text-white transition-colors mt-0.5 block"
+                      className="text-sm font-semibold text-[#2DD4BF] hover:text-white transition-colors mt-0.5 block"
                     >
                       Start Instant Chat on WhatsApp →
                     </a>
@@ -156,14 +156,14 @@ export const Contact: React.FC = () => {
               initial={{ opacity: 0, y: -10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#107361]/15 border border-[#189981]/30 text-[#22B89C] text-xs font-semibold tracking-wider uppercase mb-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]"
+              className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#14B8A6]/15 border border-[#2DD4BF]/30 text-[#2DD4BF] text-xs font-semibold tracking-wider uppercase mb-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]"
             >
               <MessageSquare className="w-3.5 h-3.5" />
               <span>START A COLLABORATION</span>
             </motion.div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#F0F2F2] tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#F5F7FA] tracking-tight">
               PROJECT{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF]">
                 ENQUIRY
               </span>
             </h2>

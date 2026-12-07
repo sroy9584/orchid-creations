@@ -7,13 +7,13 @@ export const CTASection: React.FC = () => {
   return (
     <section className="relative py-10 sm:py-14 overflow-hidden">
       {/* Ambient background glows */}
-      <div className="ambient-glow bg-[#BF54A3]/20 w-[500px] h-[500px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+      <div className="ambient-glow bg-[#D946EF]/20 w-[500px] h-[500px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-card rounded-3xl p-6 sm:p-10 md:p-12 text-center border border-white/15 shadow-glow-accent relative overflow-hidden">
           {/* Subtle decorative ring */}
-          <div className="absolute -top-24 -right-24 w-64 h-64 rounded-full border border-[#BF54A3]/25 pointer-events-none" />
-          <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full border border-[#189981]/25 pointer-events-none" />
+          <div className="absolute -top-24 -right-24 w-64 h-64 rounded-full border border-[#D946EF]/25 pointer-events-none" />
+          <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full border border-[#2DD4BF]/25 pointer-events-none" />
 
           {/* Sparkle badge */}
           <div className="eyebrow-badge mb-3">
@@ -21,9 +21,9 @@ export const CTASection: React.FC = () => {
             LET'S CREATE TOGETHER
           </div>
 
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F0F2F2] tracking-tight max-w-2xl mx-auto leading-tight">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F7FA] tracking-tight max-w-2xl mx-auto leading-tight">
             HAVE A PROJECT{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#F0F2F2] via-[#BF54A3] to-[#107361]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-[#E879F9] to-[#2DD4BF]">
               IN MIND?
             </span>
           </h2>

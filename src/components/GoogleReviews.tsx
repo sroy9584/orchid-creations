@@ -135,8 +135,8 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
           compact ? 'p-5 sm:p-7 mb-6' : 'p-6 sm:p-8 md:p-10 mb-8 sm:mb-12'
         }`}
       >
-        <div className="ambient-glow bg-[#107361]/15 w-[350px] h-[350px] -top-20 -right-20" />
-        <div className="ambient-glow bg-[#BF54A3]/15 w-[350px] h-[350px] -bottom-20 -left-20" />
+        <div className="ambient-glow bg-[#14B8A6]/15 w-[350px] h-[350px] -top-20 -right-20" />
+        <div className="ambient-glow bg-[#D946EF]/15 w-[350px] h-[350px] -bottom-20 -left-20" />
 
         <div
           className={`relative z-10 flex flex-col ${
@@ -216,7 +216,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
                 compact ? '!py-3 !px-4 flex-1' : '!py-3.5 !px-6'
               }`}
             >
-              <MessageSquare className="w-3.5 h-3.5 text-[#BF54A3]" />
+              <MessageSquare className="w-3.5 h-3.5 text-[#D946EF]" />
               <span>LEAVE FEEDBACK</span>
             </button>
           </div>
@@ -236,7 +236,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: index * 0.05 }}
             whileHover={{ y: -2 }}
-            className={`glass-card rounded-2xl border border-white/10 hover:border-[#BF54A3]/30 flex flex-col justify-between transition-all group ${
+            className={`glass-card rounded-2xl border border-white/10 hover:border-[#D946EF]/30 flex flex-col justify-between transition-all group ${
               compact ? 'p-4 sm:p-5' : 'p-6'
             }`}
           >
@@ -244,13 +244,13 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
               {/* Review Card Top: Author, Avatar, Google Verified */}
               <div className="flex items-center justify-between gap-3 mb-3">
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#BF54A3] to-[#189981] p-0.5 flex items-center justify-center shrink-0 shadow-[0_0_12px_rgba(191,84,163,0.25)]">
-                    <div className="w-full h-full rounded-full bg-[#141C1D] flex items-center justify-center text-xs font-bold text-white">
+                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#D946EF] to-[#2DD4BF] p-0.5 flex items-center justify-center shrink-0 shadow-[0_0_12px_rgba(217,70,239,0.25)]">
+                    <div className="w-full h-full rounded-full bg-[#10111B] flex items-center justify-center text-xs font-bold text-white">
                       {rev.authorInitials}
                     </div>
                   </div>
                   <div className="min-w-0">
-                    <div className="text-xs sm:text-sm font-bold text-white group-hover:text-[#D977BF] transition-colors truncate">
+                    <div className="text-xs sm:text-sm font-bold text-white group-hover:text-[#E879F9] transition-colors truncate">
                       {rev.authorName}
                     </div>
                     {rev.authorLocation && (
@@ -279,7 +279,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
                   ))}
                 </div>
 
-                <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-md bg-[#107361]/20 text-[#22B89C] border border-[#189981]/30 truncate max-w-[150px]">
+                <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-md bg-[#14B8A6]/20 text-[#2DD4BF] border border-[#2DD4BF]/30 truncate max-w-[150px]">
                   {rev.projectType}
                 </span>
               </div>
@@ -318,7 +318,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
             href={googleConfig.mapsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#BF54A3] hover:text-[#BF54A3]/80 transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#D946EF] hover:text-[#D946EF]/80 transition-colors"
           >
             <span>View all 48+ Reviews on Google Business Profile</span>
             <ExternalLink className="w-3.5 h-3.5" />
@@ -334,7 +334,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 20 }}
-              className="relative w-full max-w-lg glass-card rounded-3xl p-6 sm:p-8 border border-white/15 bg-[#141C1D] shadow-2xl text-left"
+              className="relative w-full max-w-lg glass-card rounded-3xl p-6 sm:p-8 border border-white/15 bg-[#10111B] shadow-2xl text-left"
             >
               {/* Close Button */}
               <button
@@ -349,8 +349,8 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
               {!submitted ? (
                 <>
                   <div className="flex items-center gap-2 mb-2">
-                    <Sparkles className="w-4 h-4 text-[#BF54A3]" />
-                    <span className="text-xs font-mono uppercase tracking-wider text-[#BF54A3]">
+                    <Sparkles className="w-4 h-4 text-[#D946EF]" />
+                    <span className="text-xs font-mono uppercase tracking-wider text-[#D946EF]">
                       CLIENT FEEDBACK &amp; REVIEW
                     </span>
                   </div>
@@ -405,7 +405,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
                           value={name}
                           onChange={(e) => setName(e.target.value)}
                           placeholder="e.g. Subhro Mukherjee"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-neutral-500 text-sm focus:outline-none focus:border-[#BF54A3]"
+                          className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-neutral-500 text-sm focus:outline-none focus:border-[#D946EF]"
                         />
                       </div>
                       <div>
@@ -417,7 +417,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
                           value={city}
                           onChange={(e) => setCity(e.target.value)}
                           placeholder="e.g. Kolkata / Ashoknagar"
-                          className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-neutral-500 text-sm focus:outline-none focus:border-[#BF54A3]"
+                          className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-neutral-500 text-sm focus:outline-none focus:border-[#D946EF]"
                         />
                       </div>
                     </div>
@@ -430,7 +430,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
                       <select
                         value={projectType}
                         onChange={(e) => setProjectType(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-[#192526] border border-white/10 text-white text-sm focus:outline-none focus:border-[#BF54A3]"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-[#10111B] border border-white/10 text-white text-sm focus:outline-none focus:border-[#D946EF]"
                       >
                         <option value="Bengali Wedding Cinema">Bengali Wedding Cinema</option>
                         <option value="Cinematic Music Video">Cinematic Music Video</option>
@@ -453,7 +453,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
                         value={comment}
                         onChange={(e) => setComment(e.target.value)}
                         placeholder="Tell us about the editing, color grading, pacing, and overall experience..."
-                        className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-neutral-500 text-sm focus:outline-none focus:border-[#BF54A3] resize-none"
+                        className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-neutral-500 text-sm focus:outline-none focus:border-[#D946EF] resize-none"
                       />
                     </div>
 

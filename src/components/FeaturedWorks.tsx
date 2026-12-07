@@ -27,8 +27,8 @@ export const FeaturedWorks: React.FC<FeaturedWorksProps> = ({
   return (
     <section className="relative pt-3 sm:pt-5 pb-12 sm:pb-16 overflow-hidden">
       {/* Ambient background light (Orchid & Emerald) */}
-      <div className="ambient-glow bg-[#BF54A3]/15 w-[550px] h-[550px] top-1/2 left-0 -translate-y-1/2" />
-      <div className="ambient-glow bg-[#107361]/15 w-[450px] h-[450px] top-1/4 right-0" />
+      <div className="ambient-glow bg-[#D946EF]/15 w-[550px] h-[550px] top-1/2 left-0 -translate-y-1/2" />
+      <div className="ambient-glow bg-[#14B8A6]/15 w-[450px] h-[450px] top-1/4 right-0" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -40,7 +40,7 @@ export const FeaturedWorks: React.FC<FeaturedWorksProps> = ({
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight">
               OUR BEST{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#BF54A3] via-[#D977BF] to-[#107361]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#E879F9] via-[#A855F7] to-[#2DD4BF]">
                 PROJECTS
               </span>
             </h2>
