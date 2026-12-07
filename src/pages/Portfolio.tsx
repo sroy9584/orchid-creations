@@ -23,7 +23,7 @@ export const Portfolio: React.FC = () => {
     openVideoModal,
     closeVideoModal,
     getCategoryTitle,
-  } = usePortfolio({ itemsPerPage: 9 });
+  } = usePortfolio({ itemsPerPage: 12 });
 
   return (
     <div className="relative pt-32 pb-24 min-h-screen overflow-hidden">

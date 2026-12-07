@@ -58,30 +58,8 @@ export const Pricing: React.FC = () => {
           ))}
         </div>
 
-        {/* Custom Quote Card */}
-        <div className="mt-16 glass-card rounded-3xl p-8 sm:p-10 border border-[#D946EF]/35 bg-gradient-to-r from-[#6D28D9]/25 via-[#10111B]/80 to-[#14B8A6]/15 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="max-w-2xl space-y-2 text-center md:text-left">
-            <h3 className="text-xl sm:text-2xl font-bold text-white">
-              Need a Custom Project Quotation?
-            </h3>
-            <p className="text-sm text-neutral-300 leading-relaxed">
-              {pricingTerms.customQuotePrompt}
-            </p>
-          </div>
-
-          <a
-            href={customQuoteWhatsApp}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="glass-btn-primary shrink-0 text-sm font-semibold !py-3.5 !px-8 shadow-glow-accent inline-flex items-center gap-2"
-          >
-            <MessageSquare className="w-4 h-4" />
-            <span>REQUEST BESPOKE QUOTE</span>
-          </a>
-        </div>
-
         {/* Important Terms & Policy Notes */}
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-5 rounded-2xl bg-white/[0.04] border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex items-start gap-3.5">
             <ShieldCheck className="w-5 h-5 text-[#E879F9] shrink-0 mt-0.5" />
             <div className="space-y-1">
@@ -105,6 +83,28 @@ export const Pricing: React.FC = () => {
               </p>
             </div>
           </div>
+        </div>
+
+        {/* Custom Quote Card */}
+        <div className="mt-10 glass-card rounded-3xl p-8 sm:p-10 border border-[#D946EF]/35 bg-gradient-to-r from-[#6D28D9]/25 via-[#10111B]/80 to-[#14B8A6]/15 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="max-w-2xl space-y-2 text-center md:text-left">
+            <h3 className="text-xl sm:text-2xl font-bold text-white">
+              Need a Custom Project Quotation?
+            </h3>
+            <p className="text-sm text-neutral-300 leading-relaxed">
+              {pricingTerms.customQuotePrompt}
+            </p>
+          </div>
+
+          <a
+            href={customQuoteWhatsApp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="glass-btn-primary shrink-0 text-sm font-semibold !py-3.5 !px-8 shadow-glow-accent inline-flex items-center gap-2"
+          >
+            <MessageSquare className="w-4 h-4" />
+            <span>REQUEST BESPOKE QUOTE</span>
+          </a>
         </div>
       </div>
 
