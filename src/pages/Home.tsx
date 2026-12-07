@@ -7,6 +7,7 @@ import { ServicesGrid } from '../components/ServicesGrid';
 import { AboutSection } from '../components/AboutSection';
 import { GoogleReviews } from '../components/GoogleReviews';
 import { CTASection } from '../components/CTASection';
+import { HomeClientsSection } from '../components/HomeClientsSection';
 import { VideoModal } from '../components/VideoModal';
 import { usePortfolio } from '../hooks/usePortfolio';
 
@@ -94,6 +95,9 @@ export const Home: React.FC = () => {
 
       {/* 6. CTA Section */}
       <CTASection />
+
+      {/* 7. Our Clients Horizontal Showcase */}
+      <HomeClientsSection />
 
       {/* Video Playback Modal */}
       <VideoModal
