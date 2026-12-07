@@ -65,6 +65,17 @@ const EXCLUDED_FEATURED_IDS = new Set([
   'QpQc9GlvV0w',
   'Kw5qyWc6zyE',
   'of0L5UWAljI',
+
+  // Batch 3 exclusions
+  'HjwijRuIpbI',
+  '4CMACNEA3Z8',
+  'fgR_nVjw4kw',
+  'P_PDgq4sZ24',
+  'WvjiYHGagr8',
+  'v4hwDMW5Cmk',
+  'ivlyGFpQbIc',
+  'SakDYHHlXOU',
+  'Iis34L5RCXI',
 ]);
 
 // Fetch helper using Node.js native https
