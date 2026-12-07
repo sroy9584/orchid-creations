@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react'
 import { motion } from 'framer-motion';
 import { Play, Sparkles, Clock, Eye } from 'lucide-react';
 import { PortfolioVideo } from '../types/portfolio';
+import { isBestProjectVideo } from '../hooks/usePortfolio';
 
 function formatViewCount(views: number): string {
   if (views >= 1000000) return `${(views / 1000000).toFixed(1).replace(/\.0$/, '')}M views`;
@@ -209,7 +210,7 @@ export const VideoCard: React.FC<VideoCardProps> = ({ video, categoryTitle, onPl
               <span className="w-1.5 h-1.5 rounded-full bg-white" />
               PREVIEW
             </span>
-          ) : video.featured ? (
+          ) : isBestProjectVideo(video) ? (
             <span className="flex items-center gap-1 text-[10px] sm:text-[11px] font-semibold px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full bg-[#BF54A3] backdrop-blur-md text-white border border-[#D977BF]/40 shadow-glow-accent">
               <Sparkles className="w-3 h-3" />
               Best Project

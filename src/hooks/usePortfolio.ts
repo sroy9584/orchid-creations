@@ -3,6 +3,29 @@ import portfolioDataJson from '../data/portfolioVideos.json';
 import { playlistCategories } from '../data/portfolioConfig';
 import { PortfolioVideo, SyncMetadata } from '../types/portfolio';
 
+export const MAX_BEST_PROJECT_DURATION_SECONDS = 7 * 60;
+
+/** Parse a "MM:SS" or "H:MM:SS" duration string into total seconds, or null if invalid. */
+export function parseDurationSeconds(duration?: string): number | null {
+  if (!duration) return null;
+  const parts = duration.trim().split(':');
+  if (parts.length < 2 || parts.length > 3) return null;
+
+  let totalSeconds = 0;
+  for (const part of parts) {
+    if (!/^\d+$/.test(part)) return null;
+    totalSeconds = totalSeconds * 60 + Number(part);
+  }
+  return totalSeconds;
+}
+
+/** Return true only when a video is featured and within the 7-minute Best Projects limit. */
+export function isBestProjectVideo(video: PortfolioVideo): boolean {
+  if (!video.featured) return false;
+  const seconds = parseDurationSeconds(video.duration);
+  return seconds === null || seconds <= MAX_BEST_PROJECT_DURATION_SECONDS;
+}
+
 export interface UsePortfolioOptions {
   initialCategory?: string;
   itemsPerPage?: number;
@@ -77,7 +100,7 @@ export function usePortfolio(options: UsePortfolioOptions = {}) {
 
   // Curated Featured projects (strictly sorted by upload date: newest first -> oldest last)
   const featuredVideos = useMemo(() => {
-    const list = portfolioData.videos.filter((video) => video.featured);
+    const list = portfolioData.videos.filter(isBestProjectVideo);
     return [...list].sort((a, b) => {
       const timeA = new Date(a.publishedAt || 0).getTime();
       const timeB = new Date(b.publishedAt || 0).getTime();

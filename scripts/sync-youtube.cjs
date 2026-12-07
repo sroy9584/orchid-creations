@@ -16,6 +16,7 @@ const https = require('https');
 
 const CONFIG_PATH = path.join(__dirname, '../src/data/portfolioConfig.ts');
 const VIDEOS_JSON_PATH = path.join(__dirname, '../src/data/portfolioVideos.json');
+const MAX_FEATURED_DURATION_SECONDS = 7 * 60; // Exclude videos longer than 7 minutes from Best Projects
 
 // Explicit list of video IDs to exclude from FEATURED PROJECTS per client instruction
 const EXCLUDED_FEATURED_IDS = new Set([
@@ -139,6 +140,20 @@ function formatDuration(isoDuration) {
     return `${hours}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
   }
   return `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+}
+
+// Parse "MM:SS" or "H:MM:SS" duration string into total seconds, or null if invalid
+function parseDurationSeconds(durationStr) {
+  if (!durationStr || typeof durationStr !== 'string') return null;
+  const parts = durationStr.trim().split(':');
+  if (parts.length < 2 || parts.length > 3) return null;
+
+  let totalSeconds = 0;
+  for (const part of parts) {
+    if (!/^\d+$/.test(part)) return null;
+    totalSeconds = totalSeconds * 60 + Number(part);
+  }
+  return totalSeconds;
 }
 
 // Fetch video durations in batches of up to 50 video IDs
@@ -346,6 +361,11 @@ async function main() {
       if (existing?.duration) {
         video.duration = existing.duration;
       }
+    }
+
+    const durationSeconds = parseDurationSeconds(video.duration);
+    if (video.featured && durationSeconds !== null && durationSeconds > MAX_FEATURED_DURATION_SECONDS) {
+      video.featured = false;
     }
   }
 

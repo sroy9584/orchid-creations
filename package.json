@@ -6,8 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+    "postbuild": "node scripts/sync-github.cjs",
     "preview": "vite preview",
-    "sync-youtube": "node scripts/sync-youtube.cjs"
+    "sync-youtube": "node scripts/sync-youtube.cjs",
+    "sync-github": "node scripts/sync-github.cjs",
+    "sync-github:main": "node scripts/sync-github.cjs --main"
   },
   "dependencies": {
     "clsx": "^2.1.1",
