@@ -36,7 +36,7 @@ export const Navbar: React.FC = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
-          ? 'py-3 bg-[#0D1516]/90 backdrop-blur-xl border-b border-white/10 shadow-lg'
+          ? 'py-3 glass-nav'
           : 'py-5 bg-[#0D1516]/45 backdrop-blur-md border-b border-white/5'
       }`}
     >
@@ -54,10 +54,10 @@ export const Navbar: React.FC = () => {
                 className="h-10 w-10 object-contain transition-transform duration-300 group-hover:scale-105"
               />
               <div className="flex flex-col">
-                <span className="text-base sm:text-lg font-extrabold tracking-wider text-white group-hover:text-[#BF54A3] transition-colors leading-tight">
-                  ORCHID <span className="font-light text-[#BF54A3]">CREATION</span>
+                <span className="text-base sm:text-lg font-extrabold tracking-wider text-white group-hover:text-[#D977BF] transition-colors leading-tight">
+                  ORCHID <span className="font-light text-[#D977BF]">CREATION</span>
                 </span>
-                <span className="text-[9px] uppercase tracking-wider text-[#107361] font-mono font-semibold">
+                <span className="text-[9px] uppercase tracking-wider text-[#189981] font-mono font-semibold">
                   GIVING WINGS TO YOUR STORIES
                 </span>
               </div>
@@ -65,7 +65,7 @@ export const Navbar: React.FC = () => {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-1 lg:gap-2 px-3 py-1.5 rounded-full bg-white/[0.03] border border-white/10 backdrop-blur-md">
+          <nav className="hidden md:flex items-center gap-1 lg:gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-xl shadow-[0_6px_24px_rgba(13,21,22,0.4),inset_0_1px_0_rgba(255,255,255,0.08)]">
             {navLinks.map((link) => (
               <NavLink
                 key={link.name}
@@ -84,7 +84,7 @@ export const Navbar: React.FC = () => {
                     {isActive && (
                       <motion.div
                         layoutId="activeNavIndicator"
-                        className="absolute inset-0 rounded-full bg-white/10 border border-[#BF54A3]/30 shadow-sm"
+                        className="absolute inset-0 rounded-full bg-gradient-to-r from-[#BF54A3]/25 to-[#107361]/20 border border-[#D977BF]/45 shadow-[0_0_16px_rgba(191,84,163,0.25),inset_0_1px_0_rgba(255,255,255,0.16)]"
                         transition={{ type: 'spring', bounce: 0.25, duration: 0.5 }}
                       />
                     )}

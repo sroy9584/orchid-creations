@@ -37,9 +37,9 @@ export const Portfolio: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#BF54A3]/15 border border-[#BF54A3]/30 text-[#D977BF] text-xs font-semibold tracking-wider uppercase mb-4"
+            className="eyebrow-badge mb-4"
           >
-            <Film className="w-3.5 h-3.5 text-[#107361]" />
+            <Film className="w-3.5 h-3.5 text-[#22B89C]" />
             620+ FILMS • YOUTUBE PORTFOLIO VAULT
           </motion.div>
 
@@ -80,7 +80,7 @@ export const Portfolio: React.FC = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search by video title or ID (e.g. FargqR3UwXo, Teaser)..."
-                className="w-full pl-11 pr-10 py-3 rounded-full bg-white/[0.05] border border-white/15 focus:border-[#BF54A3] focus:ring-2 focus:ring-[#BF54A3]/30 text-white placeholder-neutral-400 text-xs sm:text-sm backdrop-blur-xl transition-all outline-none shadow-glass-sm"
+                className="w-full pl-11 pr-10 py-3 rounded-full bg-white/[0.06] border border-white/15 focus:border-[#D977BF] focus:ring-2 focus:ring-[#BF54A3]/30 text-white placeholder-neutral-400 text-xs sm:text-sm backdrop-blur-xl transition-all outline-none shadow-[0_8px_28px_rgba(13,21,22,0.5),inset_0_1px_0_rgba(255,255,255,0.08)] focus:shadow-[0_0_24px_rgba(191,84,163,0.28)]"
               />
               {searchQuery && (
                 <button

@@ -13,9 +13,9 @@ export const SocialLinks: React.FC = () => {
       case 'facebook':
         return <Facebook className="w-5 h-5 text-blue-400" />;
       case 'whatsapp':
-        return <MessageSquare className="w-5 h-5 text-[#107361]" />;
+        return <MessageSquare className="w-5 h-5 text-[#22B89C]" />;
       default:
-        return <Mail className="w-5 h-5 text-[#BF54A3]" />;
+        return <Mail className="w-5 h-5 text-[#D977BF]" />;
     }
   };
 

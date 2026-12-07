@@ -16,12 +16,12 @@ export const FeaturedWorks: React.FC<FeaturedWorksProps> = ({
   onPlay,
   getCategoryTitle,
 }) => {
-  const [visibleCount, setVisibleCount] = React.useState<number>(9);
+  const [visibleCount, setVisibleCount] = React.useState<number>(8);
   const displayVideos = videos.slice(0, visibleCount);
   const hasMore = visibleCount < videos.length;
 
   const handleLoadMore = () => {
-    setVisibleCount((prev) => Math.min(prev + 9, videos.length));
+    setVisibleCount((prev) => Math.min(prev + 8, videos.length));
   };
 
   return (
@@ -34,7 +34,7 @@ export const FeaturedWorks: React.FC<FeaturedWorksProps> = ({
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 sm:mb-8">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#BF54A3]/15 border border-[#BF54A3]/30 text-[#D977BF] text-xs font-semibold tracking-wider uppercase mb-2">
+            <div className="eyebrow-badge mb-2.5">
               <Sparkles className="w-3 h-3" />
               CURATED SHOWCASE
             </div>
@@ -58,14 +58,15 @@ export const FeaturedWorks: React.FC<FeaturedWorksProps> = ({
           </Link>
         </div>
 
-        {/* Featured Video Cards Grid (3 columns on desktop) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        {/* Featured Video Cards Grid (4 columns on desktop) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
           {displayVideos.map((video) => (
             <VideoCard
               key={video.id}
               video={video}
               categoryTitle={getCategoryTitle(video.categoryId)}
               onPlay={onPlay}
+              compact={true}
             />
           ))}
         </div>

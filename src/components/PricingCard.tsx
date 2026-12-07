@@ -19,13 +19,13 @@ export const PricingCard: React.FC<PricingCardProps> = ({ pkg }) => {
       transition={{ duration: 0.5 }}
       className={`relative rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 ${
         pkg.popular
-          ? 'glass-card border-[#BF54A3]/50 shadow-glow-accent bg-[#592D4D]/25'
+          ? 'glass-card border-[#D977BF]/55 shadow-glow-accent bg-gradient-to-b from-[#592D4D]/35 via-[#192526]/75 to-[#107361]/15'
           : 'glass-card'
       }`}
     >
       {/* Popular Badge */}
       {pkg.popular && (
-        <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-[#BF54A3] to-[#592D4D] text-white text-xs font-bold uppercase tracking-wider shadow-lg flex items-center gap-1.5 border border-white/20">
+        <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-[#BF54A3] to-[#592D4D] text-white text-xs font-bold uppercase tracking-wider shadow-[0_6px_20px_rgba(191,84,163,0.45)] flex items-center gap-1.5 border border-white/25">
           <Sparkles className="w-3.5 h-3.5" />
           MOST POPULAR
         </div>
@@ -45,26 +45,26 @@ export const PricingCard: React.FC<PricingCardProps> = ({ pkg }) => {
         {/* Price Figure */}
         <div className="mt-6 mb-6 pb-6 border-b border-white/10">
           <div className="flex items-baseline gap-2">
-            <span className="text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-[#F0F2F2] to-[#BF54A3]">
+            <span className="text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-[#F0F2F2] to-[#D977BF]">
               {pkg.price}
             </span>
           </div>
           {pkg.priceNote && (
-            <span className="text-xs text-[#BF54A3] font-medium block mt-1">
+            <span className="text-xs text-[#D977BF] font-medium block mt-1">
               {pkg.priceNote}
             </span>
           )}
         </div>
 
         {/* Deliverables Box */}
-        <div className="p-4 rounded-xl bg-white/[0.04] border border-white/10 mb-6">
-          <span className="text-[11px] font-mono uppercase tracking-wider text-[#BF54A3] font-semibold block mb-2">
+        <div className="p-4 rounded-xl bg-white/[0.045] border border-white/10 mb-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
+          <span className="text-[11px] font-mono uppercase tracking-wider text-[#D977BF] font-semibold block mb-2">
             Deliverables Included:
           </span>
           <ul className="space-y-1.5">
             {pkg.deliverables.map((item, i) => (
               <li key={i} className="text-xs sm:text-sm font-medium text-white/90 flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#107361]" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#189981] shadow-[0_0_8px_rgba(24,153,129,0.75)] shrink-0" />
                 {item}
               </li>
             ))}
@@ -78,7 +78,7 @@ export const PricingCard: React.FC<PricingCardProps> = ({ pkg }) => {
           </span>
           {pkg.features.map((feat, i) => (
             <div key={i} className="flex items-start gap-2.5 text-xs text-neutral-300">
-              <Check className="w-4 h-4 text-[#107361] shrink-0 mt-0.5" />
+              <Check className="w-4 h-4 text-[#22B89C] shrink-0 mt-0.5" />
               <span>{feat}</span>
             </div>
           ))}

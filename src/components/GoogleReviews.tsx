@@ -244,13 +244,13 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
               {/* Review Card Top: Author, Avatar, Google Verified */}
               <div className="flex items-center justify-between gap-3 mb-3">
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#BF54A3] to-[#107361] p-0.5 flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#BF54A3] to-[#189981] p-0.5 flex items-center justify-center shrink-0 shadow-[0_0_12px_rgba(191,84,163,0.25)]">
                     <div className="w-full h-full rounded-full bg-[#141C1D] flex items-center justify-center text-xs font-bold text-white">
                       {rev.authorInitials}
                     </div>
                   </div>
                   <div className="min-w-0">
-                    <div className="text-xs sm:text-sm font-bold text-white group-hover:text-[#BF54A3] transition-colors truncate">
+                    <div className="text-xs sm:text-sm font-bold text-white group-hover:text-[#D977BF] transition-colors truncate">
                       {rev.authorName}
                     </div>
                     {rev.authorLocation && (
@@ -279,7 +279,7 @@ export const GoogleReviews: React.FC<GoogleReviewsProps> = ({
                   ))}
                 </div>
 
-                <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-md bg-[#107361]/15 text-[#107361] border border-[#107361]/25 truncate max-w-[150px]">
+                <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-md bg-[#107361]/20 text-[#22B89C] border border-[#189981]/30 truncate max-w-[150px]">
                   {rev.projectType}
                 </span>
               </div>

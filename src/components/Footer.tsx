@@ -35,7 +35,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative mt-24 border-t border-white/10 bg-[#0D1516] overflow-hidden">
+    <footer className="relative z-10 mt-24 section-divider bg-[#0D1516]/95 overflow-hidden">
       {/* Ambient background glows (Orchid & Emerald) */}
       <div className="ambient-glow bg-[#BF54A3]/15 w-96 h-96 -bottom-48 -left-24" />
       <div className="ambient-glow bg-[#107361]/15 w-96 h-96 -bottom-48 -right-24" />
@@ -132,7 +132,7 @@ export const Footer: React.FC = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={social.title}
-                className="w-9 h-9 rounded-xl bg-white/5 hover:bg-[#BF54A3]/25 border border-white/10 hover:border-[#BF54A3]/40 text-neutral-300 hover:text-white flex items-center justify-center transition-all duration-300 hover:scale-110"
+                className="w-9 h-9 rounded-xl bg-white/[0.05] hover:bg-[#BF54A3]/25 border border-white/10 hover:border-[#D977BF]/50 text-neutral-300 hover:text-white flex items-center justify-center shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] hover:shadow-[0_0_18px_rgba(191,84,163,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:scale-105"
               >
                 {getSocialIcon(social.platform)}
               </a>
@@ -142,10 +142,10 @@ export const Footer: React.FC = () => {
           <div className="pt-2">
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 text-xs font-semibold text-[#BF54A3] hover:text-[#BF54A3]/80"
+              className="inline-flex items-center gap-2 text-xs font-semibold text-[#D977BF] hover:text-white transition-colors group"
             >
               <span>Request Project Proposal</span>
-              <span>→</span>
+              <span className="transition-transform group-hover:translate-x-1">→</span>
             </Link>
           </div>
         </div>

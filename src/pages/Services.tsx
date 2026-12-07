@@ -18,7 +18,7 @@ export const Services: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] text-xs font-semibold tracking-wider uppercase mb-4"
+            className="eyebrow-badge mb-4"
           >
             <Sparkles className="w-3.5 h-3.5" />
             END-TO-END POST-PRODUCTION

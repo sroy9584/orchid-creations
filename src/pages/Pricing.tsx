@@ -23,7 +23,7 @@ export const Pricing: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] text-xs font-semibold tracking-wider uppercase mb-4"
+            className="eyebrow-badge mb-4"
           >
             <Tag className="w-3.5 h-3.5" />
             TRANSPARENT POST-PRODUCTION RATES
@@ -82,10 +82,10 @@ export const Pricing: React.FC = () => {
 
         {/* Important Terms & Policy Notes */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="p-5 rounded-2xl bg-white/[0.03] border border-white/10 flex items-start gap-3.5">
-            <ShieldCheck className="w-5 h-5 text-[#BF54A3] shrink-0 mt-0.5" />
+          <div className="p-5 rounded-2xl bg-white/[0.04] border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex items-start gap-3.5">
+            <ShieldCheck className="w-5 h-5 text-[#D977BF] shrink-0 mt-0.5" />
             <div className="space-y-1">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-[#BF54A3] font-semibold">
+              <h4 className="text-xs font-mono uppercase tracking-wider text-[#D977BF] font-semibold">
                 Payment Milestones
               </h4>
               <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed">
@@ -94,10 +94,10 @@ export const Pricing: React.FC = () => {
             </div>
           </div>
 
-          <div className="p-5 rounded-2xl bg-white/[0.03] border border-white/10 flex items-start gap-3.5">
-            <AlertCircle className="w-5 h-5 text-[#107361] shrink-0 mt-0.5" />
+          <div className="p-5 rounded-2xl bg-white/[0.04] border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] flex items-start gap-3.5">
+            <AlertCircle className="w-5 h-5 text-[#22B89C] shrink-0 mt-0.5" />
             <div className="space-y-1">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-[#107361] font-semibold">
+              <h4 className="text-xs font-mono uppercase tracking-wider text-[#22B89C] font-semibold">
                 Scope &amp; Complexity Note
               </h4>
               <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed">

@@ -32,13 +32,13 @@ export const Home: React.FC = () => {
       />
 
       {/* 3. Services Preview Section */}
-      <section className="relative py-10 sm:py-14 border-t border-white/5 overflow-hidden">
+      <section className="relative py-10 sm:py-14 section-divider overflow-hidden">
         <div className="ambient-glow bg-[#107361]/15 w-[500px] h-[500px] top-1/3 -right-24" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 sm:mb-8">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] text-xs font-semibold tracking-wider uppercase mb-2">
+              <div className="eyebrow-badge mb-2.5">
                 <Sparkles className="w-3 h-3" />
                 POST-PRODUCTION SUITE
               </div>
@@ -67,7 +67,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* 4. About Studio & Founder Preview */}
-      <section className="relative py-10 sm:py-14 border-t border-white/5 overflow-hidden">
+      <section className="relative py-10 sm:py-14 section-divider overflow-hidden">
         <div className="ambient-glow bg-[#BF54A3]/15 w-[500px] h-[500px] top-1/2 left-0 -translate-y-1/2" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -86,7 +86,7 @@ export const Home: React.FC = () => {
       </section>
 
       {/* 5. Client Reviews & Google Business Ratings */}
-      <section className="relative py-12 sm:py-16 border-t border-white/5 overflow-hidden">
+      <section className="relative py-12 sm:py-16 section-divider overflow-hidden">
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <GoogleReviews />
         </div>

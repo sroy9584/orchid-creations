@@ -29,12 +29,18 @@ export const App: React.FC = () => {
   return (
     <Router>
       <ScrollToTop />
-      <div className="flex flex-col min-h-screen bg-[#0D1516] text-[#F0F2F2] selection:bg-[#BF54A3]/30 selection:text-white">
+      <div className="relative flex flex-col min-h-screen bg-[#0D1516] text-[#F0F2F2] selection:bg-[#BF54A3]/30 selection:text-white">
+        {/* Subtle atmospheric ambient backdrop across all pages */}
+        <div
+          aria-hidden="true"
+          className="fixed inset-0 pointer-events-none z-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-10%,rgba(191,84,163,0.12),transparent_70%),radial-gradient(ellipse_60%_45%_at_90%_85%,rgba(16,115,97,0.1),transparent_70%)]"
+        />
+
         {/* Sticky Glass Navbar */}
         <Navbar />
 
         {/* Main Content View */}
-        <main className="flex-1">
+        <main className="relative z-10 flex-1">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/portfolio" element={<Portfolio />} />

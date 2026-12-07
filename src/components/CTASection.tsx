@@ -12,11 +12,11 @@ export const CTASection: React.FC = () => {
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="glass-card rounded-3xl p-6 sm:p-10 md:p-12 text-center border border-white/15 shadow-glow-accent relative overflow-hidden">
           {/* Subtle decorative ring */}
-          <div className="absolute -top-24 -right-24 w-64 h-64 rounded-full border border-[#BF54A3]/20 pointer-events-none" />
-          <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full border border-[#107361]/20 pointer-events-none" />
+          <div className="absolute -top-24 -right-24 w-64 h-64 rounded-full border border-[#BF54A3]/25 pointer-events-none" />
+          <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full border border-[#189981]/25 pointer-events-none" />
 
           {/* Sparkle badge */}
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] text-xs font-semibold tracking-wider uppercase mb-3">
+          <div className="eyebrow-badge mb-3">
             <Sparkles className="w-3.5 h-3.5" />
             LET'S CREATE TOGETHER
           </div>

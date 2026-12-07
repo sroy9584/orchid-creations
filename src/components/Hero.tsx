@@ -100,18 +100,18 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
         initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.6, delay: 0.24 }}
-        className="mt-6 sm:mt-8 md:mt-10 mb-2 sm:mb-4 w-full max-w-3xl p-1.5 sm:p-3 rounded-xl sm:rounded-2xl glass-card grid grid-cols-3 divide-x divide-white/10 text-center border border-white/15 bg-black/55 backdrop-blur-xl pointer-events-auto shadow-2xl"
+        className="mt-6 sm:mt-8 md:mt-10 mb-2 sm:mb-4 w-full max-w-3xl p-1.5 sm:p-3 rounded-xl sm:rounded-2xl glass-card grid grid-cols-3 divide-x divide-white/10 text-center border border-white/15 bg-black/55 backdrop-blur-xl pointer-events-auto shadow-[0_16px_44px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.12)]"
       >
         {/* Stat 1: 5+ Years */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-1 sm:px-3 py-0.5 sm:py-0">
-          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#BF54A3]/20 border border-[#BF54A3]/30 flex items-center justify-center text-[#BF54A3] shrink-0">
+          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#BF54A3]/20 border border-[#BF54A3]/35 flex items-center justify-center text-[#D977BF] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
             <Award className="w-3 h-3 sm:w-4 sm:h-4" />
           </div>
           <div className="text-center sm:text-left min-w-0">
             <div className="text-[11px] sm:text-sm md:text-base font-bold text-white leading-tight">
               {siteConfig.yearsOfExperience}
             </div>
-            <div className="text-[8px] sm:text-[11px] text-neutral-400 leading-tight truncate sm:overflow-visible">
+            <div className="text-[8px] sm:text-[11px] text-neutral-300 leading-tight truncate sm:overflow-visible">
               Post-Production Craft
             </div>
           </div>
@@ -119,14 +119,14 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
 
         {/* Stat 2: 620+ Films */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-1 sm:px-3 py-0.5 sm:py-0">
-          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#107361]/20 border border-[#107361]/30 flex items-center justify-center text-[#107361] shrink-0">
+          <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#107361]/25 border border-[#189981]/40 flex items-center justify-center text-[#22B89C] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
             <Film className="w-3 h-3 sm:w-4 sm:h-4" />
           </div>
           <div className="text-center sm:text-left min-w-0">
             <div className="text-[11px] sm:text-sm md:text-base font-bold text-white leading-tight">
               620+ Films
             </div>
-            <div className="text-[8px] sm:text-[11px] text-neutral-400 leading-tight truncate sm:overflow-visible">
+            <div className="text-[8px] sm:text-[11px] text-neutral-300 leading-tight truncate sm:overflow-visible">
               YouTube Official Vault
             </div>
           </div>
@@ -134,14 +134,14 @@ export const Hero: React.FC<HeroProps> = ({ videos = [] }) => {
 
         {/* Stat 3: 4K Ultra HD */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 px-1 sm:px-3 py-0.5 sm:py-0">
-            <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#592D4D]/30 border border-[#592D4D]/40 flex items-center justify-center text-[#D977BF] shrink-0">
+            <div className="w-5 h-5 sm:w-8 sm:h-8 rounded-lg bg-[#592D4D]/35 border border-[#BF54A3]/40 flex items-center justify-center text-[#D977BF] shrink-0 shadow-[inset_0_1px_0_rgba(255,255,255,0.15)]">
               <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
             </div>
             <div className="text-center sm:text-left min-w-0">
               <div className="text-[11px] sm:text-sm md:text-base font-bold text-white leading-tight">
                 4K Ultra HD
               </div>
-              <div className="text-[8px] sm:text-[11px] text-neutral-400 leading-tight truncate sm:overflow-visible">
+              <div className="text-[8px] sm:text-[11px] text-neutral-300 leading-tight truncate sm:overflow-visible">
                 Cinema Grade Master
               </div>
             </div>

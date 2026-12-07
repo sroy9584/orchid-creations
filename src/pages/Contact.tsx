@@ -24,7 +24,7 @@ export const Contact: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] text-xs font-semibold tracking-wider uppercase mb-4"
+            className="eyebrow-badge mb-4"
           >
             <Sparkles className="w-3.5 h-3.5" />
             CONNECT &amp; CLIENT TESTIMONIALS
@@ -64,7 +64,7 @@ export const Contact: React.FC = () => {
 
               <div className="space-y-4">
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#BF54A3]/15 border border-[#BF54A3]/30 text-[#D977BF] flex items-center justify-center shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
@@ -79,7 +79,7 @@ export const Contact: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#107361]/10 border border-[#107361]/25 text-[#107361] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#107361]/20 border border-[#189981]/30 text-[#22B89C] flex items-center justify-center shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
@@ -88,7 +88,7 @@ export const Contact: React.FC = () => {
                     </div>
                     <a
                       href={`mailto:${siteConfig.contactEmail}`}
-                      className="text-sm font-semibold text-white hover:text-[#BF54A3] transition-colors mt-0.5 block"
+                      className="text-sm font-semibold text-white hover:text-[#D977BF] transition-colors mt-0.5 block"
                     >
                       {siteConfig.contactEmail}
                     </a>
@@ -96,7 +96,7 @@ export const Contact: React.FC = () => {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <div className="w-10 h-10 rounded-xl bg-[#107361]/15 border border-[#107361]/30 text-[#107361] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#107361]/20 border border-[#189981]/35 text-[#22B89C] flex items-center justify-center shrink-0">
                     <MessageSquare className="w-5 h-5" />
                   </div>
                   <div>
@@ -107,7 +107,7 @@ export const Contact: React.FC = () => {
                       href={directWhatsApp}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm font-semibold text-[#107361] hover:text-[#107361]/80 transition-colors mt-0.5 block"
+                      className="text-sm font-semibold text-[#22B89C] hover:text-white transition-colors mt-0.5 block"
                     >
                       Start Instant Chat on WhatsApp →
                     </a>
@@ -150,13 +150,13 @@ export const Contact: React.FC = () => {
         </div>
 
         {/* Bottom Section: Dedicated Project Enquiry & Contact Form */}
-        <div className="mt-20 pt-16 border-t border-white/10">
+        <div className="mt-20 pt-16 section-divider">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <motion.div
               initial={{ opacity: 0, y: -10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#107361]/10 border border-[#107361]/25 text-[#107361] text-xs font-semibold tracking-wider uppercase mb-3"
+              className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#107361]/15 border border-[#189981]/30 text-[#22B89C] text-xs font-semibold tracking-wider uppercase mb-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]"
             >
               <MessageSquare className="w-3.5 h-3.5" />
               <span>START A COLLABORATION</span>

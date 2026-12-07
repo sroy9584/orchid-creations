@@ -64,7 +64,7 @@ export const About: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] text-xs font-semibold tracking-wider uppercase mb-4"
+            className="eyebrow-badge mb-4"
           >
             <Sparkles className="w-3.5 h-3.5" />
             THE STORY &amp; THE VISION
@@ -114,7 +114,7 @@ export const About: React.FC = () => {
                   key={i}
                   className="glass-card rounded-2xl p-6 border border-white/10 flex flex-col justify-between"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-[#BF54A3]/10 text-[#BF54A3] border border-[#BF54A3]/25 flex items-center justify-center mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#BF54A3]/15 to-[#592D4D]/20 text-[#D977BF] border border-[#BF54A3]/30 flex items-center justify-center mb-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
                     <Icon className="w-5 h-5" />
                   </div>
                   <div>
@@ -130,7 +130,7 @@ export const About: React.FC = () => {
         </div>
 
         {/* Studio Journey Timeline */}
-        <div className="mt-28 pt-16 border-t border-white/10">
+        <div className="mt-28 pt-16 section-divider">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
               STUDIO EVOLUTION
@@ -146,8 +146,13 @@ export const About: React.FC = () => {
                 key={m.year}
                 className="relative p-6 rounded-2xl glass-card border border-white/10 flex flex-col justify-between"
               >
-                <div className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#BF54A3] to-[#107361] font-mono mb-2">
-                  {m.year}
+                <div className="flex items-center justify-between mb-2">
+                  <div className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#D977BF] to-[#22B89C] font-mono">
+                    {m.year}
+                  </div>
+                  <span className="text-[11px] font-mono text-neutral-500 border border-white/10 bg-white/[0.03] px-2 py-0.5 rounded-full">
+                    0{idx + 1}
+                  </span>
                 </div>
                 <div>
                   <h4 className="text-base font-bold text-white mb-2">{m.title}</h4>

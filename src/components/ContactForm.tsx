@@ -388,7 +388,7 @@ Date: ${timestamp} (IST)
             onClick={handleWhatsAppSend}
             className="glass-btn-secondary w-full sm:w-auto text-sm font-semibold !py-3.5 !px-6 text-neutral-300 hover:text-white cursor-pointer"
           >
-            <MessageSquare className="w-4 h-4 text-[#107361]" />
+            <MessageSquare className="w-4 h-4 text-[#22B89C]" />
             <span>Send via WhatsApp</span>
           </button>
         </div>
@@ -396,7 +396,7 @@ Date: ${timestamp} (IST)
         {/* Informational micro-copy */}
         <p className="text-[11px] text-neutral-400 font-mono pt-1">
           ✓ Enquiries are formatted and delivered directly to{' '}
-          <span className="text-[#BF54A3] font-semibold">{siteConfig.contactEmail}</span>.
+          <span className="text-[#D977BF] font-semibold">{siteConfig.contactEmail}</span>.
         </p>
       </form>
     </div>

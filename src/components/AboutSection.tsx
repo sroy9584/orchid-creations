@@ -23,28 +23,28 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
           <div className="ambient-glow bg-[#BF54A3]/20 w-80 h-80 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
 
           <div className="relative rounded-3xl overflow-hidden glass-card p-3 border border-white/15 shadow-2xl">
-            <div className="relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#161922]">
+            <div className="relative rounded-2xl overflow-hidden aspect-[4/5] bg-[#0D1516] border border-white/10">
               <img
                 src={siteConfig.founderPhotoPath}
                 alt={`${siteConfig.founderName} - ${siteConfig.founderRole}`}
-                className="w-full h-full object-cover scale-110 -translate-y-5 sm:-translate-y-7 transition-transform duration-700 hover:scale-115"
+                className="w-full h-full object-cover scale-110 -translate-y-5 sm:-translate-y-7 transition-transform duration-700 hover:scale-[1.14]"
                 onError={(e) => {
                   e.currentTarget.src = './assets/images/founder-placeholder.svg';
                 }}
               />
 
               {/* Gradient overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#08090D] via-transparent to-transparent opacity-75" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0D1516] via-[#0D1516]/20 to-transparent opacity-80" />
 
               {/* Founder Overlay Info */}
-              <div className="absolute bottom-3.5 left-3.5 right-3.5 p-3.5 rounded-xl bg-black/65 backdrop-blur-md border border-white/10">
+              <div className="absolute bottom-3.5 left-3.5 right-3.5 p-3.5 rounded-xl bg-[#0D1516]/75 backdrop-blur-xl border border-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
                 <div className="text-base font-bold text-white flex items-center justify-between">
                   <span>{siteConfig.founderName}</span>
-                  <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded-full bg-[#BF54A3]/20 text-[#BF54A3] border border-[#BF54A3]/30">
+                  <span className="text-[10px] font-mono uppercase px-2.5 py-0.5 rounded-full bg-[#BF54A3]/20 text-[#D977BF] border border-[#D977BF]/35">
                     Lead Editor
                   </span>
                 </div>
-                <div className="text-xs text-neutral-400 mt-1">
+                <div className="text-xs text-neutral-300 mt-1">
                   Founder &amp; Post-Production Director
                 </div>
               </div>
@@ -57,17 +57,17 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.3, duration: 0.5 }}
-            className="absolute -bottom-4 right-1 sm:-right-4 sm:-bottom-6 p-3 sm:p-4 rounded-2xl glass-card border-[#BF54A3]/30 shadow-glow-accent bg-[#101219]/90 backdrop-blur-xl"
+            className="absolute -bottom-4 right-1 sm:-right-4 sm:-bottom-6 p-3 sm:p-4 rounded-2xl glass-card border-[#BF54A3]/35 shadow-glow-accent bg-[#0D1516]/90 backdrop-blur-xl"
           >
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-[#BF54A3]/20 text-[#BF54A3] flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#BF54A3]/25 to-[#592D4D]/30 border border-[#BF54A3]/35 text-[#D977BF] flex items-center justify-center">
                 <Award className="w-5 h-5" />
               </div>
               <div>
                 <div className="text-xl font-extrabold text-white leading-tight">
                   {siteConfig.yearsOfExperience}
                 </div>
-                <div className="text-[11px] text-neutral-400">Post-Production Craft</div>
+                <div className="text-[11px] text-neutral-300">Post-Production Craft</div>
               </div>
             </div>
           </motion.div>
@@ -83,7 +83,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
         >
           {/* Top Content: Eyebrow, Heading, Story */}
           <div className="space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#BF54A3]/10 border border-[#BF54A3]/25 text-[#BF54A3] text-xs font-semibold tracking-wider uppercase">
+            <div className="eyebrow-badge">
               <Film className="w-3.5 h-3.5" />
               THE STUDIO BEHIND THE STORIES
             </div>
@@ -112,27 +112,27 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
             {/* Quick Studio Bio Metrics (Base Location is wide across 2 columns) */}
             <div className="grid grid-cols-1 sm:grid-cols-4 gap-3 pt-3 border-t border-white/10">
               {/* Established (1 col) */}
-              <div className="p-3 rounded-xl bg-white/[0.03] border border-white/5 sm:col-span-1 flex flex-col justify-center">
+              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#BF54A3]/35 transition-colors sm:col-span-1 flex flex-col justify-center">
                 <div className="flex items-center gap-1.5 text-neutral-400 text-xs mb-1">
-                  <Calendar className="w-3.5 h-3.5 text-[#BF54A3]" />
+                  <Calendar className="w-3.5 h-3.5 text-[#D977BF]" />
                   <span>Established</span>
                 </div>
                 <div className="text-base font-bold text-white">{siteConfig.establishedYear}</div>
               </div>
 
               {/* Founder (1 col) */}
-              <div className="p-3 rounded-xl bg-white/[0.03] border border-white/5 sm:col-span-1 flex flex-col justify-center">
+              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#BF54A3]/35 transition-colors sm:col-span-1 flex flex-col justify-center">
                 <div className="flex items-center gap-1.5 text-neutral-400 text-xs mb-1">
-                  <User className="w-3.5 h-3.5 text-[#BF54A3]" />
+                  <User className="w-3.5 h-3.5 text-[#D977BF]" />
                   <span>Founder</span>
                 </div>
                 <div className="text-base font-bold text-white">{siteConfig.founderName}</div>
               </div>
 
               {/* Base Location (2 cols - Wide) */}
-              <div className="p-3 rounded-xl bg-white/[0.03] border border-white/5 sm:col-span-2 flex flex-col justify-center">
+              <div className="p-3 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#189981]/40 transition-colors sm:col-span-2 flex flex-col justify-center">
                 <div className="flex items-center gap-1.5 text-neutral-400 text-xs mb-1">
-                  <MapPin className="w-3.5 h-3.5 text-[#BF54A3]" />
+                  <MapPin className="w-3.5 h-3.5 text-[#22B89C]" />
                   <span>Base Location</span>
                 </div>
                 <div className="text-xs sm:text-[13px] font-semibold text-white leading-snug line-clamp-2">
@@ -143,7 +143,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
 
             {/* Software & Skills Pills */}
             <div>
-              <div className="text-xs font-mono uppercase tracking-wider text-[#BF54A3] font-semibold mb-2">
+              <div className="text-xs font-mono uppercase tracking-wider text-[#D977BF] font-semibold mb-2">
                 Industry Standard Software &amp; Suites:
               </div>
               <div className="flex flex-wrap gap-2">
@@ -185,7 +185,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ isFullPage = false }
                 key={disc}
                 className="glass-card rounded-2xl p-5 border border-white/10 flex items-start gap-3"
               >
-                <div className="w-8 h-8 rounded-lg bg-[#107361]/15 text-[#107361] flex items-center justify-center shrink-0 mt-0.5">
+                <div className="w-8 h-8 rounded-lg bg-[#107361]/20 border border-[#189981]/30 text-[#22B89C] flex items-center justify-center shrink-0 mt-0.5">
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div>
